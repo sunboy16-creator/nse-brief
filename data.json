@@ -1,5 +1,5 @@
 {
- "generated": "29-Nov-2026 17:39",
+ "generated": "29-Nov-2026 17:49",
  "market_date": "2026-11-27",
  "stocks": [
   {
@@ -560,8 +560,8 @@
  ],
  "perf": {
   "n": 76,
-  "day": 0.11,
-  "overall": 26.86
+  "day": 0.31,
+  "overall": 25.83
  },
  "wperf": {
   "n": 9,
