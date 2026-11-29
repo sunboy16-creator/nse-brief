@@ -1,5 +1,5 @@
 {
- "generated": "28-Nov-2026 06:47",
+ "generated": "29-Nov-2026 05:34",
  "market_date": "2026-11-27",
  "stocks": [
   {
@@ -570,14 +570,14 @@
  "mf": [
   {
    "who": "KB",
-   "overall": 57.68,
-   "day": 0.03,
+   "overall": 57.6,
+   "day": -0.09,
    "funds": 10
   },
   {
    "who": "PT",
-   "overall": 32.97,
-   "day": -0.14,
+   "overall": 32.88,
+   "day": -0.29,
    "funds": 8
   }
  ],
@@ -597,22 +597,6 @@
    "when": "2026-11-27 11:20",
    "sent": "negative",
    "txt": "**1. Single Most Important Fact**  \nS&P Global Ratings has downgraded the long-term credit ratings of Tata Motors Passenger Vehicles Limited (from **BBB** to **BBB-**) and its subsidiaries TML Holdings Pte. Ltd. / Jaguar Land Rover Automotive Plc (JLR) (from **BBB-** to **BB+**, falling below investment grade), with the outlook revised to **Stable** from Negative.\n\n---\n\n**2. Key Numbers Exactly as Stated**  \n*No operational financial metrics (revenue, EBITDA, PAT, cash flow figures) are reported in the filing.*  \n* **Credit Rating Revisions:**\n  * **Tata Motors Passenger Vehicles Limited:** Long-Term Issuer Credit Rating revised from **BBB/Negative/--** to **BBB-/Stable/--**\n  * **TML Holdings Pte. Limited & JLR:** Long-Term Issuer Credit Rating revised from **BBB-/Negative/--** to **BB+/Stable/--**\n  * **JLR Senior Unsecured Notes:** Issue rating revised from **BBB-** to **BB+**\n\n---\n\n**3. Management Guidance, Outlook, or Forward Statement**  \n* The company stated that, per S&P Global Ratings, the downgrade was *\"primarily driven by JLR's weaker-than-expected operating performance and negative free operating cash flow.\"*\n* Outlook across all entities has been revised to **Stable**.\n\n---\n\n**4. What a Shareholder Should Watch or Act On**  \n* **JLR Cash Flows & Operating Performance:** Monitor JLR's upcoming operational recovery and cash generation, which S&P identified as weak and cash-flow negative.\n* **Borrowing Costs:** Watch for potential increases in borrowing costs or debt refinancing terms for JLR and TML Holdings, as JLR's rating has crossed into speculative/sub-investment grade (BB+).\n\n---\n\n**5. One-Line Net Read**  \n**Negative**: Credit downgrade across the group, specifically pushing key subsidiary JLR out of investment grade into BB+ due to weak operating performance and negative free operating cash flow."
-  },
-  {
-   "s": "TMCV",
-   "n": "Tata Motors Limited",
-   "cat": "Acquisition",
-   "when": "2026-11-26 20:29",
-   "sent": "positive",
-   "txt": "**1. Most Important Fact**  \nTata Motors Limited\u2019s (formerly TML Commercial Vehicles Limited) shareholding in Automobile Corporation of Goa Limited (ACGL) has passively increased from 48.98% to 50.17% following ACGL's buyback and extinguishment of 1,44,639 equity shares. Consequently, ACGL has transitioned from an associate company to a majority-owned subsidiary and will be fully consolidated.\n\n---\n\n**2. Key Numbers Exactly as Stated**  \n* **Shareholding Change:** Increased by 1.19% (from 48.98% to 50.17%).  \n* **New Shares Acquired / Consideration:** Zero / Not Applicable (passive increase).  \n* **Shares Extinguished by ACGL:** 1,44,639 equity shares.  \n* **ACGL Authorized Share Capital (FY26):** \u20b925,00,00,000  \n* **ACGL Revenue from Operations (last 3 years):**  \n  * **FY25-26:** \u20b9933.65 crore (\u20b9933,65,49,000)  \n  * **FY24-25:** \u20b9660.77 crore  \n  * **FY23-24:** \u20b9584.34 crore  \n*(Note: EBITDA, PAT, and profit margins are not disclosed in the document).*\n\n---\n\n**3. Management Guidance / Forward Statements**  \nNo forward-looking guidance was given, other than stating that *\"ACGL will be consolidated as a subsidiary of the Company\"* and that ACGL's business is aligned with the automotive sector in which the Company operates.\n\n---\n\n**4. What a Shareholder Should Watch or Act On**  \n* **Watch:** The upcoming consolidation of ACGL\u2019s full revenue and balance sheet into Tata Motors\u2019 financial results.  \n* **Action:** None required; the change occurred passively via ACGL's buyback without any capital outlay by Tata Motors.\n\n---\n\n**5. One-Line Net Read**  \n**Neutral to mildly positive:** Tata Motors gains majority control and consolidation of a growing supplier/bus-body manufacturer without incurring any cash expenditure."
-  },
-  {
-   "s": "COFORGE",
-   "n": "Coforge Limited",
-   "cat": "Press Release",
-   "when": "2026-11-26 13:11",
-   "sent": "positive",
-   "txt": "**1. Single Most Important Fact**\nCoforge announced that its proprietary platform, **Coforge EvolveOps.AI\u2122** (part of the Coforge Nuuron enterprise AI enablement suite), won the enterprise-category award for *\"AI Platforms, Infrastructure & Developer Tools\"* at The Economic Times\u2019 Most Innovative AI Product Awards 2026.\n\n---\n\n**2. Key Numbers Exactly as Stated**\n*No company financial figures (revenue, EBITDA, margin, PAT, or deal/contract values) were provided in this filing.*\n\n**Platform Operational & Client Impact Metrics Stated:**\n* **27** enterprise clients operating in live production.\n* **>110,000** nodes, **500,000** assets, and **3,100+** GPUs actively managed.\n* **>45 million** end users served.\n* **28** operationalized AI agent personas collaborating over the Model Context Protocol (MCP).\n* **>16 million** events harmonized daily across **85** telemetry systems.\n* **97.5%** reduction in operational noise.\n* **40%** autonomous resolution of incidents for enterprise clients.\n* **60%** reduction in combined MTTD (Mean Time to Detect) and MTTR (Mean Time to Resolve).\n* **25%** reduction in downtime.\n* **40%** reduction in IT operational expenses for clients.\n* **Zero P1 incidents** across **193 critical systems** over the trailing 12 months.\n\n---\n\n**3. Management Guidance & Forward Statements**\n* **Ashish Kumar (Global Head, Cloud & AI Infrastructure, Coforge):** Paraphrased/quoted: Moving beyond reactive monitoring to deliver autonomous, self-healing tech operations combining open-source foundations, purpose-built small language models, and multi-agent systems to enable clients to achieve *\"zero disruption, zero touch, and zero friction across their enterprise estate.\"*\n* **Company Outlook:** Coforge positions itself as an \"AI-native engineering services leader\" moving *\"beyond AI experimentation\"* to target measurable business outcomes, including lower operating costs, faster cycle times, higher conversion rates, and sustained margin growth.\n\n---\n\n**4. What a Shareholder Should Watch or Act On**\n* No corporate action required. \n* Monitor future earnings reports to see whether deployment of EvolveOps.AI / Nuuron expands beyond the current 27 enterprise clients and contributes meaningfully to platform-led revenue and margins.\n\n---\n\n**5. One-Line Net Read**\n* **Neutral to mildly positive:** A brand/marketing validation of Coforge\u2019s enterprise AI and automation capabilities, but carries no immediate financial or order-inflow impact."
   }
  ],
  "movers": {
