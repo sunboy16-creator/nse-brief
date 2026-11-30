@@ -1,5 +1,5 @@
 {
- "generated": "29-Nov-2026 17:49",
+ "generated": "30-Nov-2026 06:30",
  "market_date": "2026-11-27",
  "stocks": [
   {
@@ -560,8 +560,8 @@
  ],
  "perf": {
   "n": 76,
-  "day": 0.31,
-  "overall": 25.83
+  "day": 0.29,
+  "overall": 26.56
  },
  "wperf": {
   "n": 9,
@@ -581,24 +581,7 @@
    "funds": 8
   }
  ],
- "digests": [
-  {
-   "s": "IDEA",
-   "n": "Vodafone Idea Limited",
-   "cat": "Credit Rating- Others",
-   "when": "2026-11-27 21:30",
-   "sent": "positive",
-   "txt": "Based on the provided filing, here is the factual summary:\n\n### 1. The Single Most Important Fact\nCARE Ratings Limited has withdrawn its credit rating for Vodafone Idea Limited with effect from November 27, 2024 (erroneously dated 27th November, 2026 in the text), following the company's repayment of relevant fund-based facilities and receipt of No Dues Certificates (NDC) and No Objection Certificates (NOC) from lenders.\n\n### 2. Key Numbers Exactly as Stated\n* None stated in the document (no revenue, EBITDA, debt amounts, or contract values are disclosed).\n\n### 3. Management Guidance, Outlook, or Forward Statements\n* None stated in the document.\n\n### 4. What a Shareholder Should Watch or Act On\n* Note the full repayment/clearance of the specific bank facilities rated by CARE, eliminating those rated obligations. \n* Monitor overall debt levels and remaining credit ratings assigned by other rating agencies to assess ongoing liquidity and credit profile.\n\n### 5. One-Line Net Read\n* **Neutral to slightly positive**: The rating was withdrawn routinely at the company's request following repayment and receipt of No Dues Certificates, rather than an adverse rating action."
-  },
-  {
-   "s": "TMPV",
-   "n": "Tata Motors Passenger Vehicles Limited",
-   "cat": "Credit Rating",
-   "when": "2026-11-27 11:20",
-   "sent": "negative",
-   "txt": "**1. Single Most Important Fact**  \nS&P Global Ratings has downgraded the long-term credit ratings of Tata Motors Passenger Vehicles Limited (from **BBB** to **BBB-**) and its subsidiaries TML Holdings Pte. Ltd. / Jaguar Land Rover Automotive Plc (JLR) (from **BBB-** to **BB+**, falling below investment grade), with the outlook revised to **Stable** from Negative.\n\n---\n\n**2. Key Numbers Exactly as Stated**  \n*No operational financial metrics (revenue, EBITDA, PAT, cash flow figures) are reported in the filing.*  \n* **Credit Rating Revisions:**\n  * **Tata Motors Passenger Vehicles Limited:** Long-Term Issuer Credit Rating revised from **BBB/Negative/--** to **BBB-/Stable/--**\n  * **TML Holdings Pte. Limited & JLR:** Long-Term Issuer Credit Rating revised from **BBB-/Negative/--** to **BB+/Stable/--**\n  * **JLR Senior Unsecured Notes:** Issue rating revised from **BBB-** to **BB+**\n\n---\n\n**3. Management Guidance, Outlook, or Forward Statement**  \n* The company stated that, per S&P Global Ratings, the downgrade was *\"primarily driven by JLR's weaker-than-expected operating performance and negative free operating cash flow.\"*\n* Outlook across all entities has been revised to **Stable**.\n\n---\n\n**4. What a Shareholder Should Watch or Act On**  \n* **JLR Cash Flows & Operating Performance:** Monitor JLR's upcoming operational recovery and cash generation, which S&P identified as weak and cash-flow negative.\n* **Borrowing Costs:** Watch for potential increases in borrowing costs or debt refinancing terms for JLR and TML Holdings, as JLR's rating has crossed into speculative/sub-investment grade (BB+).\n\n---\n\n**5. One-Line Net Read**  \n**Negative**: Credit downgrade across the group, specifically pushing key subsidiary JLR out of investment grade into BB+ due to weak operating performance and negative free operating cash flow."
-  }
- ],
+ "digests": [],
  "movers": {
   "gainers": [
    {
