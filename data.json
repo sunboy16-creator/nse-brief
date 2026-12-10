@@ -1,244 +1,272 @@
 {
- "generated": "05-Dec-2026 10:19",
- "market_date": "2026-12-04",
+ "generated": "10-Dec-2026 10:18",
+ "market_date": "2026-12-09",
  "stocks": [
   {
-   "s": "PARAS",
-   "n": "Paras Defence and Space Technologies Lim",
-   "c": 7.1,
-   "d": 8.9,
-   "p": 1533.5
+   "s": "ZENTEC",
+   "n": "Zen Technologies Limited",
+   "c": 6.35,
+   "d": 12.4,
+   "p": 2016.6
   },
   {
-   "s": "TMCV",
-   "n": "Tata Motors Limited",
-   "c": 4.99,
-   "d": 50.1,
-   "p": 433.55
-  },
-  {
-   "s": "AARTIPHARM",
-   "n": "Aarti Pharmalabs Limited",
-   "c": 4.56,
-   "d": 41.6,
-   "p": 1119.5
-  },
-  {
-   "s": "ROUTE",
-   "n": "ROUTE MOBILE LIMITED",
-   "c": 3.08,
-   "d": 21.1,
-   "p": 436.35
-  },
-  {
-   "s": "COFORGE",
-   "n": "Coforge Limited",
-   "c": 2.76,
-   "d": 43.8,
-   "p": 2122.0
-  },
-  {
-   "s": "IREDA",
-   "n": "Indian Renewable Energy Development Agen",
-   "c": 2.59,
-   "d": 10.9,
-   "p": 124.54
-  },
-  {
-   "s": "PNB",
-   "n": "Punjab National Bank",
-   "c": 2.33,
-   "d": 35.8,
-   "p": 149.1
-  },
-  {
-   "s": "ANTHEM",
-   "n": "Anthem Biosciences Limited",
-   "c": 2.09,
-   "d": 47.7,
-   "p": 1042.4
-  },
-  {
-   "s": "TECHM",
-   "n": "Tech Mahindra Limited",
-   "c": 2.0,
-   "d": 38.1,
-   "p": 913.9
-  },
-  {
-   "s": "TCS",
-   "n": "Tata Consultancy Services Limited",
-   "c": 1.84,
-   "d": 43.0,
-   "p": 2546.0
-  },
-  {
-   "s": "IEX",
-   "n": "Indian Energy Exchange Limited",
-   "c": 1.82,
-   "d": 13.9,
-   "p": 110.7
-  },
-  {
-   "s": "CAMS",
-   "n": "Computer Age Management Services Limited",
-   "c": 1.75,
-   "d": 37.1,
-   "p": 734.6
-  },
-  {
-   "s": "INFY",
-   "n": "Infosys Limited",
-   "c": 1.69,
-   "d": 52.6,
-   "p": 1171.3
-  },
-  {
-   "s": "IOC",
-   "n": "Indian Oil Corporation Limited",
-   "c": 1.66,
-   "d": 51.5,
-   "p": 144.31
-  },
-  {
-   "s": "IDEAFORGE",
-   "n": "Ideaforge Technology Limited",
-   "c": 1.45,
-   "d": 41.9,
-   "p": 892.95
-  },
-  {
-   "s": "VBL",
-   "n": "Varun Beverages Limited",
-   "c": 1.33,
-   "d": 49.8,
-   "p": 432.9
-  },
-  {
-   "s": "IDFCFIRSTB",
-   "n": "IDFC First Bank Limited",
-   "c": 1.25,
-   "d": 45.4,
-   "p": 86.5
-  },
-  {
-   "s": "GAIL",
-   "n": "GAIL (India) Limited",
-   "c": 1.22,
-   "d": 58.3,
-   "p": 192.28
-  },
-  {
-   "s": "SBIFUNDS",
-   "n": "SBI Funds Management Limited",
-   "c": 1.14,
-   "d": 58.9,
-   "p": 511.2
-  },
-  {
-   "s": "ITC",
-   "n": "ITC Limited",
-   "c": 1.05,
-   "d": 49.9,
-   "p": 302.15
-  },
-  {
-   "s": "BSE",
-   "n": "BSE Limited",
-   "c": 1.05,
-   "d": 40.2,
-   "p": 4121.4
-  },
-  {
-   "s": "SBIN",
-   "n": "State Bank of India",
-   "c": 0.98,
-   "d": 43.0,
-   "p": 1126.9
-  },
-  {
-   "s": "IRCTC",
-   "n": "Indian Railway Catering And Tourism Corp",
-   "c": 0.55,
-   "d": 45.3,
-   "p": 445.15
-  },
-  {
-   "s": "RELIANCE",
-   "n": "Reliance Industries Limited",
-   "c": 0.44,
-   "d": 57.1,
-   "p": 1341.6
-  },
-  {
-   "s": "TATATECH",
-   "n": "Tata Technologies Limited",
-   "c": 0.41,
-   "d": 45.8,
-   "p": 709.45
-  },
-  {
-   "s": "IDEA",
-   "n": "Vodafone Idea Limited",
-   "c": 0.34,
-   "d": 20.1,
-   "p": 11.94
-  },
-  {
-   "s": "CDSL",
-   "n": "Central Depository Services (India) Limi",
-   "c": 0.26,
-   "d": 30.1,
-   "p": 1434.0
-  },
-  {
-   "s": "DEEPAKNTR",
-   "n": "Deepak Nitrite Limited",
-   "c": 0.17,
-   "d": 44.3,
-   "p": 1596.4
-  },
-  {
-   "s": "TRITURBINE",
-   "n": "Triveni Turbine Limited",
-   "c": 0.17,
-   "d": 33.9,
-   "p": 479.6
-  },
-  {
-   "s": "BAJAJHFL",
-   "n": "Bajaj Housing Finance Limited",
-   "c": 0.14,
-   "d": 44.6,
-   "p": 79.6
-  },
-  {
-   "s": "LGEINDIA",
-   "n": "LG Electronics India Limited",
-   "c": 0.03,
-   "d": 53.0,
-   "p": 1755.8
-  },
-  {
-   "s": "HDFCBANK",
-   "n": "HDFC Bank Limited",
-   "c": 0.01,
-   "d": 49.7,
-   "p": 862.1
+   "s": "ETERNAL",
+   "n": "ETERNAL LIMITED",
+   "c": 6.05,
+   "d": 40.5,
+   "p": 402.35
   },
   {
    "s": "HFCL",
    "n": "HFCL Limited",
-   "c": 0.0,
-   "d": null,
-   "p": 0.0
+   "c": 5.0,
+   "d": 37.9,
+   "p": 181.34
+  },
+  {
+   "s": "SWIGGY",
+   "n": "Swiggy Limited",
+   "c": 4.36,
+   "d": 22.3,
+   "p": 182.31
+  },
+  {
+   "s": "NYKAA",
+   "n": "FSN E-Commerce Ventures Limited",
+   "c": 2.97,
+   "d": 55.5,
+   "p": 381.4
+  },
+  {
+   "s": "IDEAFORGE",
+   "n": "Ideaforge Technology Limited",
+   "c": 2.83,
+   "d": 28.4,
+   "p": 902.05
+  },
+  {
+   "s": "PARAS",
+   "n": "Paras Defence and Space Technologies Lim",
+   "c": 2.65,
+   "d": 18.5,
+   "p": 1524.4
+  },
+  {
+   "s": "HDBFS",
+   "n": "HDB Financial Services Limited",
+   "c": 2.39,
+   "d": 52.8,
+   "p": 513.8
+  },
+  {
+   "s": "ANTHEM",
+   "n": "Anthem Biosciences Limited",
+   "c": 2.33,
+   "d": 39.6,
+   "p": 1041.8
   },
   {
    "s": "IGIL",
    "n": "International Gemological Institute Limi",
-   "c": 0.0,
-   "d": 60.2,
-   "p": 500.15
+   "c": 2.33,
+   "d": 45.7,
+   "p": 487.35
+  },
+  {
+   "s": "PNB",
+   "n": "Punjab National Bank",
+   "c": 2.28,
+   "d": 44.1,
+   "p": 153.52
+  },
+  {
+   "s": "IEX",
+   "n": "Indian Energy Exchange Limited",
+   "c": 1.95,
+   "d": 49.7,
+   "p": 110.69
+  },
+  {
+   "s": "INFY",
+   "n": "Infosys Limited",
+   "c": 1.94,
+   "d": 46.9,
+   "p": 1252.8
+  },
+  {
+   "s": "CDSL",
+   "n": "Central Depository Services (India) Limi",
+   "c": 1.91,
+   "d": 38.5,
+   "p": 1433.0
+  },
+  {
+   "s": "CAMS",
+   "n": "Computer Age Management Services Limited",
+   "c": 1.71,
+   "d": 40.9,
+   "p": 736.4
+  },
+  {
+   "s": "BSE",
+   "n": "BSE Limited",
+   "c": 1.64,
+   "d": 34.2,
+   "p": 4114.5
+  },
+  {
+   "s": "ROUTE",
+   "n": "ROUTE MOBILE LIMITED",
+   "c": 1.31,
+   "d": 25.6,
+   "p": 445.55
+  },
+  {
+   "s": "LGEINDIA",
+   "n": "LG Electronics India Limited",
+   "c": 1.29,
+   "d": 60.6,
+   "p": 1764.4
+  },
+  {
+   "s": "BHARTIHEXA",
+   "n": "Bharti Hexacom Limited",
+   "c": 1.06,
+   "d": 58.6,
+   "p": 1528.8
+  },
+  {
+   "s": "TCS",
+   "n": "Tata Consultancy Services Limited",
+   "c": 0.97,
+   "d": 43.5,
+   "p": 2693.0
+  },
+  {
+   "s": "BAJFINANCE",
+   "n": "Bajaj Finance Limited",
+   "c": 0.96,
+   "d": 55.6,
+   "p": 1090.9
+  },
+  {
+   "s": "SBIN",
+   "n": "State Bank of India",
+   "c": 0.85,
+   "d": 54.1,
+   "p": 1132.5
+  },
+  {
+   "s": "IOC",
+   "n": "Indian Oil Corporation Limited",
+   "c": 0.72,
+   "d": 63.0,
+   "p": 148.76
+  },
+  {
+   "s": "JIOFIN",
+   "n": "Jio Financial Services Limited",
+   "c": 0.65,
+   "d": 49.2,
+   "p": 215.7
+  },
+  {
+   "s": "BEL",
+   "n": "Bharat Electronics Limited",
+   "c": 0.6,
+   "d": 48.7,
+   "p": 411.7
+  },
+  {
+   "s": "ITCHOTELS",
+   "n": "ITC Hotels Limited",
+   "c": 0.53,
+   "d": 42.5,
+   "p": 199.63
+  },
+  {
+   "s": "TMCV",
+   "n": "Tata Motors Limited",
+   "c": 0.49,
+   "d": 59.1,
+   "p": 421.6
+  },
+  {
+   "s": "DEEPAKNTR",
+   "n": "Deepak Nitrite Limited",
+   "c": 0.49,
+   "d": 46.4,
+   "p": 1635.6
+  },
+  {
+   "s": "SBIFUNDS",
+   "n": "SBI Funds Management Limited",
+   "c": 0.47,
+   "d": 54.7,
+   "p": 515.4
+  },
+  {
+   "s": "COFORGE",
+   "n": "Coforge Limited",
+   "c": 0.42,
+   "d": 44.8,
+   "p": 2278.0
+  },
+  {
+   "s": "TECHM",
+   "n": "Tech Mahindra Limited",
+   "c": 0.4,
+   "d": 54.8,
+   "p": 962.25
+  },
+  {
+   "s": "ICICIAMC",
+   "n": "ICICI Prudential Asset Management Compan",
+   "c": 0.28,
+   "d": 62.2,
+   "p": 2869.6
+  },
+  {
+   "s": "AARTIIND",
+   "n": "Aarti Industries Limited",
+   "c": 0.17,
+   "d": 50.8,
+   "p": 455.15
+  },
+  {
+   "s": "TATATECH",
+   "n": "Tata Technologies Limited",
+   "c": 0.14,
+   "d": 39.4,
+   "p": 709.45
+  },
+  {
+   "s": "TRITURBINE",
+   "n": "Triveni Turbine Limited",
+   "c": 0.13,
+   "d": 70.8,
+   "p": 454.55
+  },
+  {
+   "s": "BAJAJHFL",
+   "n": "Bajaj Housing Finance Limited",
+   "c": 0.09,
+   "d": 59.5,
+   "p": 78.01
+  },
+  {
+   "s": "BDL",
+   "n": "Bharat Dynamics Limited",
+   "c": 0.08,
+   "d": 30.4,
+   "p": 1127.4
+  },
+  {
+   "s": "SHAKTIPUMP",
+   "n": "Shakti Pumps (India) Limited",
+   "c": 0.07,
+   "d": 35.6,
+   "p": 367.25
   },
   {
    "s": "MOREPENLAB",
@@ -248,314 +276,286 @@
    "p": 0.0
   },
   {
-   "s": "ITCHOTELS",
-   "n": "ITC Hotels Limited",
-   "c": -0.05,
-   "d": 62.0,
-   "p": 198.64
-  },
-  {
-   "s": "BDL",
-   "n": "Bharat Dynamics Limited",
-   "c": -0.2,
-   "d": 24.1,
-   "p": 1130.7
-  },
-  {
-   "s": "TMPV",
-   "n": "Tata Motors Passenger Vehicles Limited",
-   "c": -0.42,
-   "d": 44.5,
-   "p": 259.0
-  },
-  {
-   "s": "LT",
-   "n": "Larsen & Toubro Limited",
-   "c": -0.47,
-   "d": 48.1,
-   "p": 4110.7
-  },
-  {
-   "s": "ICICIAMC",
-   "n": "ICICI Prudential Asset Management Compan",
-   "c": -0.47,
-   "d": 63.4,
-   "p": 2857.2
-  },
-  {
-   "s": "MAZDOCK",
-   "n": "Mazagon Dock Shipbuilders Limited",
-   "c": -0.57,
-   "d": 22.3,
-   "p": 1935.0
-  },
-  {
-   "s": "EMCURE",
-   "n": "Emcure Pharmaceuticals Limited",
-   "c": -0.59,
-   "d": 67.4,
-   "p": 2210.6
-  },
-  {
-   "s": "TATACONSUM",
-   "n": "TATA CONSUMER PRODUCTS LIMITED",
-   "c": -0.71,
+   "s": "RELIANCE",
+   "n": "Reliance Industries Limited",
+   "c": -0.17,
    "d": 50.7,
-   "p": 1117.8
-  },
-  {
-   "s": "HDBFS",
-   "n": "HDB Financial Services Limited",
-   "c": -0.72,
-   "d": 56.2,
-   "p": 511.45
-  },
-  {
-   "s": "JIOFIN",
-   "n": "Jio Financial Services Limited",
-   "c": -0.73,
-   "d": 42.0,
-   "p": 216.5
-  },
-  {
-   "s": "COALINDIA",
-   "n": "Coal India Limited",
-   "c": -0.77,
-   "d": 57.3,
-   "p": 387.5
-  },
-  {
-   "s": "TITAN",
-   "n": "Titan Company Limited",
-   "c": -0.81,
-   "d": 60.8,
-   "p": 4575.0
-  },
-  {
-   "s": "BEL",
-   "n": "Bharat Electronics Limited",
-   "c": -0.86,
-   "d": 49.0,
-   "p": 420.55
+   "p": 1324.9
   },
   {
    "s": "SBILIFE",
    "n": "SBI Life Insurance Company Limited",
-   "c": -0.86,
-   "d": 50.9,
-   "p": 1825.3
-  },
-  {
-   "s": "HINDCOPPER",
-   "n": "Hindustan Copper Limited",
-   "c": -0.87,
-   "d": 52.2,
-   "p": 405.15
-  },
-  {
-   "s": "BUILDPRO",
-   "n": "Shankara Buildpro Limited",
-   "c": -1.0,
-   "d": 48.9,
-   "p": 162.02
-  },
-  {
-   "s": "IPCALAB",
-   "n": "IPCA Laboratories Limited",
-   "c": -1.07,
-   "d": 59.8,
-   "p": 1808.6
-  },
-  {
-   "s": "IOLCP",
-   "n": "IOL Chemicals and Pharmaceuticals Limite",
-   "c": -1.1,
-   "d": 37.5,
-   "p": 173.74
-  },
-  {
-   "s": "BHARTIHEXA",
-   "n": "Bharti Hexacom Limited",
-   "c": -1.16,
-   "d": 60.0,
-   "p": 1511.5
-  },
-  {
-   "s": "ETERNAL",
-   "n": "ETERNAL LIMITED",
-   "c": -1.2,
-   "d": 53.5,
-   "p": 371.45
-  },
-  {
-   "s": "PATANJALI",
-   "n": "Patanjali Foods Limited",
-   "c": -1.28,
-   "d": 16.5,
-   "p": 393.0
-  },
-  {
-   "s": "NTPC",
-   "n": "NTPC Limited",
-   "c": -1.32,
-   "d": 63.0,
-   "p": 322.0
-  },
-  {
-   "s": "INDIASHLTR",
-   "n": "India Shelter Finance Corporation Limite",
-   "c": -1.59,
-   "d": 57.1,
-   "p": 606.1
-  },
-  {
-   "s": "MARKSANS",
-   "n": "Marksans Pharma Limited",
-   "c": -1.67,
-   "d": 49.1,
-   "p": 282.0
-  },
-  {
-   "s": "SHAKTIPUMP",
-   "n": "Shakti Pumps (India) Limited",
-   "c": -1.69,
-   "d": 16.2,
-   "p": 376.3
-  },
-  {
-   "s": "PIDILITIND",
-   "n": "Pidilite Industries Limited",
-   "c": -2.06,
-   "d": 66.5,
-   "p": 1556.4
-  },
-  {
-   "s": "MOSCHIP",
-   "n": "Moschip Technologies Limited",
-   "c": -2.26,
-   "d": 37.1,
-   "p": 167.01
-  },
-  {
-   "s": "SWIGGY",
-   "n": "Swiggy Limited",
-   "c": -2.42,
-   "d": 27.6,
-   "p": 177.36
-  },
-  {
-   "s": "ZENTEC",
-   "n": "Zen Technologies Limited",
-   "c": -2.44,
-   "d": 36.4,
-   "p": 1934.4
-  },
-  {
-   "s": "ABDL",
-   "n": "Allied Blenders and Distillers Limited",
-   "c": -2.45,
-   "d": 44.0,
-   "p": 876.1
-  },
-  {
-   "s": "AARTIIND",
-   "n": "Aarti Industries Limited",
-   "c": -2.5,
-   "d": 55.2,
-   "p": 449.1
+   "c": -0.2,
+   "d": 54.0,
+   "p": 1817.4
   },
   {
    "s": "TRENT",
    "n": "Trent Limited",
-   "c": -2.63,
-   "d": 48.0,
-   "p": 3354.3
+   "c": -0.21,
+   "d": 50.0,
+   "p": 3295.0
   },
   {
-   "s": "NYKAA",
-   "n": "FSN E-Commerce Ventures Limited",
-   "c": -2.73,
-   "d": 52.2,
-   "p": 355.05
+   "s": "MAZDOCK",
+   "n": "Mazagon Dock Shipbuilders Limited",
+   "c": -0.28,
+   "d": 22.0,
+   "p": 1942.5
   },
   {
-   "s": "BAJFINANCE",
-   "n": "Bajaj Finance Limited",
-   "c": -2.8,
-   "d": 60.9,
-   "p": 1060.5
+   "s": "IDFCFIRSTB",
+   "n": "IDFC First Bank Limited",
+   "c": -0.29,
+   "d": 51.0,
+   "p": 83.45
+  },
+  {
+   "s": "HINDCOPPER",
+   "n": "Hindustan Copper Limited",
+   "c": -0.4,
+   "d": 52.0,
+   "p": 402.6
+  },
+  {
+   "s": "ITC",
+   "n": "ITC Limited",
+   "c": -0.43,
+   "d": 60.3,
+   "p": 300.5
+  },
+  {
+   "s": "COALINDIA",
+   "n": "Coal India Limited",
+   "c": -0.49,
+   "d": 62.6,
+   "p": 389.2
+  },
+  {
+   "s": "HDFCBANK",
+   "n": "HDFC Bank Limited",
+   "c": -0.51,
+   "d": 55.2,
+   "p": 866.5
+  },
+  {
+   "s": "PATANJALI",
+   "n": "Patanjali Foods Limited",
+   "c": -0.51,
+   "d": 62.5,
+   "p": 397.1
+  },
+  {
+   "s": "INDIASHLTR",
+   "n": "India Shelter Finance Corporation Limite",
+   "c": -0.51,
+   "d": 55.4,
+   "p": 606.15
+  },
+  {
+   "s": "TMPV",
+   "n": "Tata Motors Passenger Vehicles Limited",
+   "c": -0.53,
+   "d": 52.9,
+   "p": 260.75
+  },
+  {
+   "s": "LT",
+   "n": "Larsen & Toubro Limited",
+   "c": -0.54,
+   "d": 59.8,
+   "p": 4137.5
+  },
+  {
+   "s": "PIDILITIND",
+   "n": "Pidilite Industries Limited",
+   "c": -0.73,
+   "d": 71.4,
+   "p": 1560.0
+  },
+  {
+   "s": "IOLCP",
+   "n": "IOL Chemicals and Pharmaceuticals Limite",
+   "c": -0.75,
+   "d": 41.1,
+   "p": 176.45
+  },
+  {
+   "s": "IRCTC",
+   "n": "Indian Railway Catering And Tourism Corp",
+   "c": -0.77,
+   "d": 55.8,
+   "p": 442.7
+  },
+  {
+   "s": "EMCURE",
+   "n": "Emcure Pharmaceuticals Limited",
+   "c": -0.79,
+   "d": 53.6,
+   "p": 2199.0
+  },
+  {
+   "s": "TATACONSUM",
+   "n": "TATA CONSUMER PRODUCTS LIMITED",
+   "c": -0.81,
+   "d": 60.1,
+   "p": 1145.5
+  },
+  {
+   "s": "IREDA",
+   "n": "Indian Renewable Energy Development Agen",
+   "c": -0.92,
+   "d": 36.0,
+   "p": 121.33
+  },
+  {
+   "s": "MOSCHIP",
+   "n": "Moschip Technologies Limited",
+   "c": -0.97,
+   "d": 41.3,
+   "p": 164.29
+  },
+  {
+   "s": "MARKSANS",
+   "n": "Marksans Pharma Limited",
+   "c": -1.05,
+   "d": 50.2,
+   "p": 277.7
+  },
+  {
+   "s": "IDEA",
+   "n": "Vodafone Idea Limited",
+   "c": -1.09,
+   "d": 25.4,
+   "p": 11.82
+  },
+  {
+   "s": "IPCALAB",
+   "n": "IPCA Laboratories Limited",
+   "c": -1.17,
+   "d": 59.4,
+   "p": 1823.8
+  },
+  {
+   "s": "GAIL",
+   "n": "GAIL (India) Limited",
+   "c": -1.24,
+   "d": 60.1,
+   "p": 198.5
+  },
+  {
+   "s": "TITAN",
+   "n": "Titan Company Limited",
+   "c": -1.3,
+   "d": 53.4,
+   "p": 4765.8
+  },
+  {
+   "s": "AARTIPHARM",
+   "n": "Aarti Pharmalabs Limited",
+   "c": -1.35,
+   "d": 47.5,
+   "p": 1098.2
+  },
+  {
+   "s": "NTPC",
+   "n": "NTPC Limited",
+   "c": -1.46,
+   "d": 63.6,
+   "p": 317.8
+  },
+  {
+   "s": "BUILDPRO",
+   "n": "Shankara Buildpro Limited",
+   "c": -1.46,
+   "d": 59.4,
+   "p": 147.0
+  },
+  {
+   "s": "ABDL",
+   "n": "Allied Blenders and Distillers Limited",
+   "c": -2.53,
+   "d": 40.6,
+   "p": 840.55
+  },
+  {
+   "s": "VBL",
+   "n": "Varun Beverages Limited",
+   "c": -3.11,
+   "d": 42.5,
+   "p": 433.0
   },
   {
    "s": "DIXON",
    "n": "Dixon Technologies (India) Limited",
-   "c": -3.14,
-   "d": 33.1,
-   "p": 12785.0
+   "c": -5.64,
+   "d": 38.7,
+   "p": 12895.0
   }
  ],
  "watch": [
   {
-   "s": "KIRLPNU",
-   "n": "Kirloskar Pneumatic Company Limited",
-   "c": 3.03,
-   "d": 46.0,
-   "p": 655.3
-  },
-  {
-   "s": "UNIPARTS",
-   "n": "Uniparts India Limited",
-   "c": 2.5,
-   "d": 58.2,
-   "p": 741.05
-  },
-  {
-   "s": "KRBL",
-   "n": "KRBL Limited",
-   "c": 1.32,
-   "d": 36.7,
-   "p": 414.45
-  },
-  {
-   "s": "HSCL",
-   "n": "Himadri Speciality Chemical Limited",
-   "c": 0.75,
-   "d": 33.4,
-   "p": 539.55
-  },
-  {
    "s": "FIEMIND",
    "n": "Fiem Industries Limited",
-   "c": 0.13,
-   "d": 47.1,
-   "p": 2044.6
-  },
-  {
-   "s": "ANANTRAJ",
-   "n": "Anant Raj Limited",
-   "c": -0.02,
-   "d": 34.2,
-   "p": 447.8
-  },
-  {
-   "s": "NEPHROPLUS",
-   "n": "Nephrocare Health Services Limited",
-   "c": -0.44,
-   "d": 64.5,
-   "p": 680.15
+   "c": 1.44,
+   "d": 49.9,
+   "p": 2051.8
   },
   {
    "s": "NETWEB",
    "n": "Netweb Technologies India Limited",
-   "c": -1.65,
-   "d": 19.4,
-   "p": 4404.5
+   "c": 0.53,
+   "d": 31.8,
+   "p": 4453.0
+  },
+  {
+   "s": "NEPHROPLUS",
+   "n": "Nephrocare Health Services Limited",
+   "c": 0.37,
+   "d": 61.6,
+   "p": 678.2
+  },
+  {
+   "s": "HSCL",
+   "n": "Himadri Speciality Chemical Limited",
+   "c": -0.59,
+   "d": 26.1,
+   "p": 610.5
+  },
+  {
+   "s": "KRBL",
+   "n": "KRBL Limited",
+   "c": -0.6,
+   "d": 35.8,
+   "p": 397.75
+  },
+  {
+   "s": "UNIPARTS",
+   "n": "Uniparts India Limited",
+   "c": -0.73,
+   "d": 56.2,
+   "p": 727.1
+  },
+  {
+   "s": "KIRLPNU",
+   "n": "Kirloskar Pneumatic Company Limited",
+   "c": -0.75,
+   "d": 51.2,
+   "p": 630.0
+  },
+  {
+   "s": "ANANTRAJ",
+   "n": "Anant Raj Limited",
+   "c": -0.99,
+   "d": 58.2,
+   "p": 447.9
   },
   {
    "s": "THERMAX",
    "n": "Thermax Limited",
-   "c": -2.45,
-   "d": 46.0,
-   "p": 2746.9
+   "c": -1.74,
+   "d": 54.5,
+   "p": 2719.1
   }
  ],
  "perf": {
@@ -565,271 +565,238 @@
  },
  "wperf": {
   "n": 9,
-  "day": 0.35
+  "day": -0.34
  },
  "mf": [
   {
    "who": "KB",
-   "overall": 58.7,
-   "day": 0.03,
+   "overall": 59.98,
+   "day": 0.01,
    "funds": 10
   },
   {
    "who": "PT",
-   "overall": 33.53,
-   "day": -0.08,
+   "overall": 34.76,
+   "day": 0.08,
    "funds": 8
   }
  ],
- "digests": [
-  {
-   "s": "EMCURE",
-   "n": "Emcure Pharmaceuticals Limited",
-   "cat": "Credit Rating- Revision",
-   "when": "2026-12-04 18:23",
-   "sent": "positive",
-   "txt": "### 1. Most Important Fact\nCRISIL Ratings **upgraded** Emcure Pharmaceuticals' long-term bank facilities rating to **\u2018CRISIL AA/Stable\u2019** (from \u2018CRISIL AA-/Positive\u2019) and reaffirmed the short-term rating at **\u2018CRISIL A1+\u2019**, and subsequently **withdrew the ratings** at the company\u2019s request (as Emcure will continue to maintain bank facility credit ratings exclusively from CARE Ratings Limited).\n\n---\n\n### 2. Key Numbers Exactly as Stated\n\n#### Headline Financial Indicators (from Rationale & Adjusted Table):\n| Metric | H1 FY2027 | H1 FY2026 | FY2026 | FY2025 |\n| :--- | :--- | :--- | :--- | :--- |\n| **Operating Income / Revenue** | Rs 5,401 cr (+24% YoY) | Rs 4,370 cr | Rs 9,204 cr* (+17% YoY) | Rs 7,895 cr* |\n| **Net Profit / PAT (adjusted)** | Rs 606 cr (+30% YoY) | Rs 466 cr | Rs 738 cr | Rs 553 cr |\n| **PAT Margin** | \u2014 | \u2014 | 8.0% | 7.0% |\n| **EBITDA Margin** | 20.0% | \u2014 | 19.4% | 18.6% |\n| **Adjusted Debt / Networth** | \u2014 | \u2014 | 0.42x | 0.21x |\n| **Adjusted Interest Coverage** | \u2014 | \u2014 | 13.92x | 9.03x |\n\n*\\*Note: Text cites FY26/FY25 revenue as Rs 9,204 cr / Rs 7,895 cr; the CRISIL-adjusted summary table records operating income as Rs 9,088 cr (FY26) vs Rs 7,910 cr (FY25).*\n\n#### Debt & Liquidity:\n* **Rated Bank Facilities:** Rs 1,957.5 crore.\n* **Net Debt (excl. lease liabilities):** Rs 1,317 crore as of September 30, 2026 (increased from Rs 1,054 crore as of March 31, 2026, due to acquisition payouts: Zuventus remaining stake, Manx portfolio, Mantra earn-out, Gennova minority stake, and UK portfolio).\n* **Cash & Equivalents:** Rs 167 crore as of September 30, 2026.\n* **Annual Cash Accrual:** Exceeding Rs 1,000 crore.\n* **Working Capital Cycle:** Gross Current Assets stood at ~200 days as of September 30, 2026 (inventory ~110 days, receivables ~94 days); bank limit utilisation averaged ~55% over the 12 months through June 2026.\n\n---\n\n### 3. Management Guidance & Forward Statements\n* **Profitability:** Expected to remain in a healthy **~20\u201321% range**, aided by higher contribution from complex and value-added products.\n* **Growth Drivers:** Medium-term growth will be supported by new product launches, scale-up of complex products (such as liposomal amphotericin B), healthy ARV order book, expansion into dermatology/consumer-wellness, and traction across Europe, Canada, and emerging markets. Minimal US market exposure shields the group from US tariff and pricing risks.\n* **Sensitivities:** Upward revision trigger is sustained revenue growth with profitability exceeding 22%; downward trigger is a drop in operating margin below ~15% or a sharp stretch in working capital/large debt-funded M&A.\n\n---\n\n### 4. What a Shareholder Should Watch or Act On\n* **Rating Agency Consolidation:** No operational impact from the rating withdrawal; the company is retaining CARE Ratings for its bank lines.\n* **Working Capital & Leverage:** Monitor inventory/receivable levels (~200 days GCA) and net debt trajectory following recent M&A payouts.\n* **Operating Momentum:** Track whether H1 FY27's strong revenue growth (+24%) and 20% EBITDA margin are sustained in H2.\n\n---\n\n### 5. One-Line Net Read\n**Positive**: Reflects strong operating performance, rising margins (reaching 20%), and an underlying credit upgrade to 'AA/Stable' based on diversified, non-US-dependent business expansion."
-  },
-  {
-   "s": "IDFCFIRSTB",
-   "n": "IDFC First Bank Limited",
-   "cat": "Outcome of Board Meeting",
-   "when": "2026-12-04 08:57",
-   "sent": "positive",
-   "txt": "**1. Single Most Important Fact**  \nThe Board of Directors approved an aggregate fundraise of up to **\u20b97,500 crore** via a preferential allotment of equity shares and warrants at **\u20b984.09 per share/warrant** to marquee domestic and foreign institutional investors.\n\n---\n\n**2. Key Numbers Exactly as Stated**  \n* **Total Fundraise:** Up to \u20b97,500 crore.\n* **Upfront Inflow:** The Bank will receive **61% upfront** (100% of the Equity Share subscription + 25% of the aggregate Warrant subscription), with the remaining 75% of warrant value payable upon exercise.\n* **Securities Breakdown:**\n  * **Equity Shares:** Up to 42,81,12,600 shares (face value \u20b910, premium \u20b974.09) @ \u20b984.09, aggregating up to **~\u20b93,600 crore**.\n  * **Warrants:** Up to 46,37,88,400 warrants @ \u20b984.09 (exercisable 1:1 for equity shares within 18 months), aggregating up to **~\u20b93,900 crore**.\n* **Investor Allocation & Shareholding Details (Fully Diluted Basis):**\n  * **Platinum Invictus B 2025 RSC Limited:** 13,15,25,700 shares + 24,42,62,000 warrants (~\u20b93,160 crore); stake increases from **5.07% to 8.54%**.\n  * **CPP Investment Board Private Holdings (4) Inc.:** 7,53,35,900 shares + 13,99,09,600 warrants (~\u20b91,810 crore); stake increases from **0.00% to 2.26%**.\n  * **Currant Sea Investments B.V. (Warburg Pincus affiliate):** Up to 4,28,70,700 shares + up to 7,96,16,800 warrants (~\u20b91,030 crore); stake increases from **9.42% to 9.82%**.\n  * **Life Insurance Corporation of India (LIC):** 11,89,20,200 shares (~\u20b91,000 crore); stake increases from **2.35% to 3.37%**.\n  * **SBI Pension Funds (NPS Trust A/c):** 5,94,60,100 shares (~\u20b9500 crore); stake increases from **0.33% to 0.93%**.\n\n---\n\n**3. Management Guidance / Outlook / Forward Statements**  \n* No P&L or operational guidance was provided.  \n* Warrants are exercisable in one or more tranches on or before **18 months** from the date of allotment. If not exercised within 18 months, they will lapse and the 25% upfront paid amount will be forfeited.  \n* No special rights (such as board appointment or rights of first refusal) are being granted under the Subscription Agreements.\n\n---\n\n**4. What a Shareholder Should Watch or Act On**  \n* **Shareholder Approval:** Specific voting approval is required from members to approve the terms of this preferential issue.\n* **Regulatory Approvals:** Requires statutory and regulatory clearances before allotment.\n* **Dilution & Timing:** Watch for execution timeline and subsequent warrant exercises over the next 18 months bringing in the remaining 39% (~\u20b92,925 crore).\n\n---\n\n**5. One-Line Net Read**  \n**Positive**: Major capital raise of \u20b97,500 crore (61% upfront) from top-tier institutional backers (CPPIB, Warburg Pincus, LIC, SBI Pension Funds) at \u20b984.09 significantly strengthens the Bank's capital adequacy for balance sheet growth."
-  },
-  {
-   "s": "HFCL",
-   "n": "HFCL Limited",
-   "cat": "Reply to Clarification- Financial results",
-   "when": "2026-12-03 10:24",
-   "sent": "neutral",
-   "txt": "### 1. Most Important Fact\nThis filing is a compliance clarification to the National Stock Exchange of India (NSE) explicitly confirming that **there has been no change in the financial figures** for the second quarter and half-year ended September 30, 2026 (originally submitted on October 19, 2026). The resubmission was made solely to provide a fresh, fully machine-readable/searchable OCR-scanned copy and XBRL acknowledgements pursuant to NSE queries.\n\n---\n\n### 2. Key Financial Numbers\n*(Amounts in \u20b9 Crore; the filing does not report explicit percentage delta columns or separate EBITDA figures)*\n\n#### **Consolidated Financial Highlights**\n| Metric | Q2 Ended Sep 30, 2026 (Un-audited) | Q1 Ended Jun 30, 2026 (Un-audited) | Q2 Ended Sep 30, 2025 (Un-audited) | H1 Ended Sep 30, 2026 (Un-audited) | H1 Ended Sep 30, 2025 (Un-audited) |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| **Revenue from Operations** | 2,541.79 | 1,914.98 | 1,043.34 | 4,456.77 | 1,914.36 |\n| **Other Income** | 27.46 | 31.15 | 13.04 | 58.61 | 27.57 |\n| **Total Income** | 2,569.25 | 1,946.13 | 1,056.38 | 4,515.38 | 1,941.93 |\n| **Finance Costs** | 65.34 | 62.48 | 60.90 | 127.82 | 116.52 |\n| **Depreciation & Amortisation** | 53.72 | 51.25 | 35.93 | 104.97 | 68.13 |\n| **Profit Before Tax (PBT)** | 538.60 | 331.52 | 106.34 | 870.12 | 61.64 |\n| **Tax Expense** | 144.38 | 85.88 | 34.42 | 230.26 | 19.02 |\n| **Net Profit (PAT) for the period** | **394.22** | **245.64** | **71.92** | **639.86** | **42.62** |\n| *\u2014 Attributable to Owners of Parent* | 362.91 | 228.60 | 67.86 | 591.51 | 35.62 |\n| *\u2014 Attributable to Non-controlling interests* | 31.30 | 17.04 | 4.05 | 48.34 | 7.00 |\n| **Total Comprehensive Income** | 380.65 | 317.80 | 64.13 | 698.45 | 73.75 |\n| **Basic EPS (\u20b9)** | 2.37 | 1.49 | 0.47 | 3.86 | 0.25 |\n| **Diluted EPS (\u20b9)** | 2.36 | 1.49 | 0.47 | 3.85 | 0.25 |\n\n#### **Standalone Financial Highlights**\n| Metric | Q2 Ended Sep 30, 2026 (Un-audited) | Q1 Ended Jun 30, 2026 (Un-audited) | Q2 Ended Sep 30, 2025 (Un-audited) | H1 Ended Sep 30, 2026 (Un-audited) | H1 Ended Sep 30, 2025 (Un-audited) |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| **Revenue from Operations** | 2,177.76 | 1,607.80 | 1,003.13 | 3,785.56 | 1,792.41 |\n| **PBT** | 358.51 | 240.12 | 89.71 | 598.63 | 26.82 |\n| **Net Profit (PAT)** | **268.02** | **179.21** | **61.44** | **447.23** | **19.10** |\n| **Basic EPS (\u20b9)** | 1.75 | 1.17 | 0.42 | 2.92 | 0.13 |\n\n---\n\n### 3. Management Guidance & Forward Statements\n* **None stated.** This document contains no qualitative business outlook, management commentary, or guidance statements.\n\n---\n\n### 4. What a Shareholder Should Watch or Act On\n* **No action required:** This is purely a technical exchange resubmission for PDF readability/OCR compliance.\n* **Corporate Actions / Capital Utilization noted in Notes:**\n  * **Warrants:** \u20b9138.75 Cr (25% upfront) was received on May 25, 2026 for 7.50 Cr convertible warrants issued at \u20b974 each; \u20b948.75 Cr has been utilized, while \u20b990 Cr remains in bank fixed deposits. The remaining 75% is payable within 18 months of allotment upon exercise.\n  * **QIP Proceeds:** Out of \u20b9550 Cr raised previously, \u20b9525.67 Cr has been utilized, and the unutilized balance of \u20b924.33 Cr remains invested in FDs / monitoring account.\n\n---\n\n### 5. One-Line Net Read\n**Neutral**: Entirely procedural clarification to the exchange confirming that earlier reported quarterly financial numbers remain unchanged."
-  },
-  {
-   "s": "IOC",
-   "n": "Indian Oil Corporation Limited",
-   "cat": "Change in Director(s)",
-   "when": "2026-12-03 09:51",
-   "sent": "neutral",
-   "txt": "**1. Single Most Important Fact**  \nDr. Sujata Sharma (DIN: 07775238) has ceased to be a Director on the Board of Indian Oil Corporation Limited effective 3rd December 2026, following the completion of her central deputation tenure in the Ministry of Petroleum & Natural Gas (MoP&NG) on 2nd December 2026 (afternoon).\n\n**2. Key Numbers**  \n* No financial metrics, revenue, profit, or contract values are reported in this filing.  \n* Relevant identifiers: DIN 07775238; Effective cessation date: 3rd December 2026.\n\n**3. Management Guidance / Outlook**  \n* None stated in the document.\n\n**4. What a Shareholder Should Watch or Act On**  \n* No shareholder action required; watch for subsequent announcements regarding the appointment of a replacement Government Nominee Director representing the MoP&NG.\n\n**5. One-Line Net Read**  \n* **Neutral**: Routine administrative change in government nominee directorship with no impact on operations or financial performance."
-  }
- ],
+ "digests": [],
  "movers": {
   "gainers": [
    {
-    "s": "SAKSOFT",
-    "n": "Saksoft Limited",
-    "c": 19.99,
-    "d": 7.8,
-    "p": 141.27
+    "s": "NIITMTS",
+    "n": "NIIT Learning Systems Limited",
+    "c": 20.0,
+    "d": 4.9,
+    "p": 209.89
    },
    {
-    "s": "OLAELEC",
-    "n": "Ola Electric Mobility Limited",
-    "c": 18.27,
-    "d": 13.2,
-    "p": 34.11
+    "s": "IVALUE",
+    "n": "Ivalue Infosolutions Limited",
+    "c": 18.22,
+    "d": 11.1,
+    "p": 312.1
    },
    {
-    "s": "SYNCOMF",
-    "n": "Syncom Formulations (India) Limi",
-    "c": 11.88,
-    "d": 11.2,
-    "p": 29.95
+    "s": "NIITLTD",
+    "n": "NIIT Limited",
+    "c": 17.52,
+    "d": 5.0,
+    "p": 80.71
    },
    {
-    "s": "CARRARO",
-    "n": "Carraro India Limited",
-    "c": 10.3,
-    "d": 5.1,
-    "p": 572.9
+    "s": "QUADFUTURE",
+    "n": "Quadrant Future Tek Limited",
+    "c": 16.79,
+    "d": 4.6,
+    "p": 472.05
    },
    {
-    "s": "EMUDHRA",
-    "n": "eMudhra Limited",
-    "c": 9.99,
-    "d": 39.0,
-    "p": 442.65
+    "s": "QUICKHEAL",
+    "n": "Quick Heal Technologies Limited",
+    "c": 16.17,
+    "d": 3.5,
+    "p": 225.14
    },
    {
-    "s": "MOL",
-    "n": "Meghmani Organics Limited",
-    "c": 9.88,
-    "d": 3.1,
-    "p": 55.62
+    "s": "NELCAST",
+    "n": "Nelcast Limited",
+    "c": 14.12,
+    "d": 10.8,
+    "p": 195.77
    },
    {
-    "s": "TRIVENI",
-    "n": "Triveni Engineering & Industries",
-    "c": 8.98,
-    "d": 37.2,
-    "p": 265.84
+    "s": "63MOONS",
+    "n": "63 moons technologies limited",
+    "c": 13.1,
+    "d": 11.9,
+    "p": 1003.0
    },
    {
-    "s": "KSHINTL",
-    "n": "KSH International Limited",
-    "c": 8.62,
-    "d": 6.6,
-    "p": 1107.9
+    "s": "DSSL",
+    "n": "Dynacons Systems & Solutions Lim",
+    "c": 11.73,
+    "d": 9.6,
+    "p": 1260.5
    },
    {
-    "s": "STUDDS",
-    "n": "Studds Accessories Limited",
-    "c": 8.33,
-    "d": 9.3,
-    "p": 461.5
+    "s": "LAXMIDENTL",
+    "n": "Laxmi Dental Limited",
+    "c": 10.72,
+    "d": 4.0,
+    "p": 206.2
    },
    {
-    "s": "WPIL",
-    "n": "WPIL Limited",
-    "c": 8.25,
-    "d": 28.4,
-    "p": 369.5
+    "s": "RSYSTEMS",
+    "n": "R Systems International Limited",
+    "c": 10.69,
+    "d": 6.8,
+    "p": 277.73
    }
   ],
   "losers": [
    {
-    "s": "MANAKCOAT",
-    "n": "Manaksia Coated Metals & Industr",
-    "c": -7.75,
-    "d": 49.8,
-    "p": 157.14
+    "s": "MENONBE",
+    "n": "Menon Bearings Limited",
+    "c": -7.92,
+    "d": 42.9,
+    "p": 336.6
    },
    {
-    "s": "KAYNES",
-    "n": "Kaynes Technology India Limited",
-    "c": -6.56,
-    "d": 23.1,
-    "p": 2747.0
+    "s": "SHRINGARMS",
+    "n": "Shringar House of Mangalsutra Li",
+    "c": -7.2,
+    "d": 56.2,
+    "p": 259.75
    },
    {
-    "s": "VAIBHAVGBL",
-    "n": "Vaibhav Global Limited",
-    "c": -5.87,
-    "d": 55.0,
-    "p": 149.97
+    "s": "APCOTEXIND",
+    "n": "Apcotex Industries Limited",
+    "c": -6.54,
+    "d": 17.9,
+    "p": 531.6
    },
    {
-    "s": "CUB",
-    "n": "City Union Bank Limited",
-    "c": -5.72,
-    "d": 36.9,
-    "p": 212.5
+    "s": "CENTUM",
+    "n": "Centum Electronics Limited",
+    "c": -5.84,
+    "d": 25.1,
+    "p": 4424.1
    },
    {
-    "s": "EXICOM",
-    "n": "Exicom Tele-Systems Limited",
-    "c": -5.09,
-    "d": 20.6,
-    "p": 133.6
+    "s": "SFCTECH",
+    "n": "SFC Environmental Technologies L",
+    "c": -5.83,
+    "d": 44.2,
+    "p": 444.85
    },
    {
-    "s": "CYIENTDLM",
-    "n": "Cyient DLM Limited",
-    "c": -5.08,
-    "d": 49.6,
-    "p": 834.55
+    "s": "DIXON",
+    "n": "Dixon Technologies (India) Limit",
+    "c": -5.64,
+    "d": 38.7,
+    "p": 12895.0
    },
    {
-    "s": "MILKYMIST",
-    "n": "Milky Mist Dairy Food Limited",
-    "c": -4.99,
-    "d": 72.9,
-    "p": 346.7
+    "s": "STEL",
+    "n": "Stel Holdings Limited",
+    "c": -5.37,
+    "d": 73.1,
+    "p": 683.7
    },
    {
-    "s": "PASHUPATI",
-    "n": "Pashupati Cotspin Limited",
-    "c": -4.99,
-    "d": 100.0,
-    "p": 28.19
+    "s": "JAYBARMARU",
+    "n": "Jay Bharat Maruti Limited",
+    "c": -5.19,
+    "d": 55.8,
+    "p": 125.38
    },
    {
-    "s": "XTRANET",
-    "n": "Xtranet Technologies Limited",
-    "c": -4.95,
-    "d": 61.5,
-    "p": 256.5
+    "s": "TIL",
+    "n": "TIL Limited",
+    "c": -4.98,
+    "d": 71.3,
+    "p": 212.15
    },
    {
-    "s": "GMMPFAUDLR",
-    "n": "GMM Pfaudler Limited",
-    "c": -4.72,
-    "d": 46.7,
-    "p": 1439.4
+    "s": "JSLL",
+    "n": "Jeena Sikho Lifecare Limited",
+    "c": -4.87,
+    "d": 53.0,
+    "p": 322.35
    }
   ],
   "delivery": [
    {
-    "s": "PASHUPATI",
-    "n": "Pashupati Cotspin Limited",
-    "c": -4.99,
+    "s": "ARYAMAN",
+    "n": "Aryaman Financial Services Limit",
+    "c": 0.64,
     "d": 100.0,
-    "p": 28.19
-   },
-   {
-    "s": "ZSARACOM",
-    "n": "Saraswati Commercial India Limit",
-    "c": -0.03,
-    "d": 100.0,
-    "p": 9482.5
+    "p": 838.4
    },
    {
     "s": "INDPRUD",
     "n": "Industrial & Prudential Investme",
-    "c": 1.97,
+    "c": -0.49,
     "d": 100.0,
-    "p": 6169.0
+    "p": 6120.0
    },
    {
-    "s": "BENGALASM",
-    "n": "Bengal & Assam Company Limited",
-    "c": 0.71,
-    "d": 98.0,
-    "p": 5693.5
+    "s": "ASTAR",
+    "n": "Asian Star Company Limited",
+    "c": -0.37,
+    "d": 98.1,
+    "p": 638.1
    },
    {
-    "s": "BENARAS",
-    "n": "Benares Hotels Limited",
-    "c": 0.08,
-    "d": 94.7,
-    "p": 10224.0
+    "s": "EMUDHRA",
+    "n": "eMudhra Limited",
+    "c": 4.99,
+    "d": 97.9,
+    "p": 512.3
    },
    {
-    "s": "IRISDOREME",
-    "n": "Iris Clothings Limited",
-    "c": -1.03,
-    "d": 93.4,
-    "p": 56.45
+    "s": "AFSL",
+    "n": "Abans Financial Services Limited",
+    "c": 0.0,
+    "d": 97.8,
+    "p": 201.14
    },
    {
     "s": "CONSOFINVT",
     "n": "Consolidated Finvest & Holdings ",
-    "c": 0.36,
-    "d": 93.2,
-    "p": 321.15
+    "c": 0.06,
+    "d": 95.5,
+    "p": 320.2
    },
    {
-    "s": "DISAQ",
-    "n": "Disa India Limited",
-    "c": 0.81,
-    "d": 91.7,
-    "p": 10940.0
+    "s": "BNAGROCHEM",
+    "n": "BN Agrochem Limited",
+    "c": -0.35,
+    "d": 91.8,
+    "p": 11.53
    },
    {
-    "s": "SAGCEM",
-    "n": "Sagar Cements Limited",
-    "c": 0.12,
-    "d": 91.6,
-    "p": 142.71
+    "s": "SUNRAKSHAK",
+    "n": "Sunrakshakk Industries India Lim",
+    "c": 1.46,
+    "d": 91.1,
+    "p": 357.45
    },
    {
-    "s": "BELDING",
-    "n": "Belding India Limited",
-    "c": -1.31,
-    "d": 91.3,
-    "p": 741.65
+    "s": "ULTRAMAR",
+    "n": "Ultramarine & Pigments Limited",
+    "c": -0.85,
+    "d": 90.2,
+    "p": 396.65
+   },
+   {
+    "s": "GRANDOAK",
+    "n": "Grand Oak Canyons Distillery Lim",
+    "c": 1.15,
+    "d": 90.2,
+    "p": 29.9
    }
   ]
  },
@@ -852,13 +819,12 @@
  "pcr": {
   "NIFTY": {
    "all": 0.987,
-   "all_prev": 1.198,
+   "all_prev": 0.894,
    "vol": 1.054,
    "near": 0.903,
    "near_exp": "2026-12-08",
-   "near_prev": 1.023,
+   "near_prev": 0.755,
    "series": [
-    1.212,
     0.862,
     0.778,
     0.878,
@@ -887,18 +853,18 @@
     1.094,
     0.742,
     1.198,
+    0.894,
     0.987
    ]
   },
   "BANKNIFTY": {
    "all": 0.998,
-   "all_prev": 0.969,
+   "all_prev": 0.894,
    "vol": 0.865,
    "near": 0.968,
    "near_exp": "2026-12-29",
-   "near_prev": 0.954,
+   "near_prev": 0.87,
    "series": [
-    1.018,
     0.936,
     0.884,
     0.932,
@@ -927,6 +893,7 @@
     0.892,
     0.905,
     0.969,
+    0.894,
     0.998
    ]
   },
