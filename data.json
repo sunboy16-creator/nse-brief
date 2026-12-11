@@ -1,5 +1,5 @@
 {
- "generated": "11-Dec-2026 06:01",
+ "generated": "11-Dec-2026 18:51",
  "market_date": "2026-12-10",
  "stocks": [
   {
@@ -576,8 +576,8 @@
   },
   {
    "who": "PT",
-   "overall": 34.04,
-   "day": -0.53,
+   "overall": 33.93,
+   "day": -0.61,
    "funds": 8
   }
  ],
