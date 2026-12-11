@@ -1,5 +1,5 @@
 {
- "generated": "10-Dec-2026 19:56",
+ "generated": "11-Dec-2026 06:01",
  "market_date": "2026-12-10",
  "stocks": [
   {
@@ -560,8 +560,8 @@
  ],
  "perf": {
   "n": 76,
-  "day": 0.42,
-  "overall": 27.61
+  "day": -0.11,
+  "overall": 26.93
  },
  "wperf": {
   "n": 9,
@@ -570,18 +570,99 @@
  "mf": [
   {
    "who": "KB",
-   "overall": 59.06,
-   "day": 0.06,
+   "overall": 58.23,
+   "day": -0.46,
    "funds": 10
   },
   {
    "who": "PT",
-   "overall": 34.77,
-   "day": 0.07,
+   "overall": 34.04,
+   "day": -0.53,
    "funds": 8
   }
  ],
- "digests": [],
+ "digests": [
+  {
+   "s": "BEL",
+   "n": "Bharat Electronics Limited",
+   "cat": "Bagging/Receiving of orders/contracts",
+   "when": "2026-12-10 15:14",
+   "sent": "positive",
+   "txt": "**1. Single Most Important Fact**\nBharat Electronics Limited (BEL) has secured additional orders worth \u20b9755 Crore since its prior disclosure on 13th November, 2026.\n\n**2. Key Numbers Exactly as Stated**\n* **Order Value:** \u20b9755 Crore (additional orders received).\n* *Note:* No revenue, EBITDA, PAT, margin figures, execution timelines, or YoY/QoQ deltas were provided in the filing.\n\n**3. Management Guidance & Forward Statements**\n* None stated in the document. The filing lists the scope of major orders received: electronic warfare, communication equipment, avionics, electro-optics, tank sub-systems, jammers, batteries, components, upgrades, spares, and services.\n\n**4. What a Shareholder Should Watch or Act On**\n* Track the cumulative order book buildup and execution pace over subsequent quarters, as this contract adds to BEL's pipeline across multiple core defense electronics domains.\n\n**5. One-Line Net Read**\n* **Positive**: Steady, incremental order inflow (\u20b9755 Crore) reinforcing revenue visibility across BEL's diversified defense electronics portfolio."
+  },
+  {
+   "s": "PIDILITIND",
+   "n": "Pidilite Industries Limited",
+   "cat": "Action(s) taken or orders passed",
+   "when": "2026-12-10 12:14",
+   "sent": "neutral",
+   "txt": "**1. Most Important Fact**\nPidilite Industries has received an Order-in-Original (dated December 9, 2026 / received December 9, 2026) from the Office of the Assistant Commissioner, CGST & Central Excise, Division-XI (Vapi-III), Surat Commissionerate, imposing total GST penalties of \u20b92,07,70,663 under the CGST Act, 2017.\n\n**2. Key Numbers Exactly as Stated**\n* **Penalty (FY 2020\u201321 to FY 2023\u201324):** Rs. 1,04,56,633/-\n* **Penalty (FY 2024\u201325 and FY 2025\u201326):** Rs. 1,03,14,030/-\n* *(No revenue, EBITDA, PAT, or operational financial figures are reported in this filing).*\n\n**3. Management Guidance / Forward Statements**\n* The order is appealable; the company is reviewing it and evaluating next steps.\n* The company stated it *\"will make an assessment to exercise its right to appeal to the highest authority as permitted in law.\"*\n* Management confirmed: *\"There is no material impact on financials, operations or other activities of the Company.\"*\n\n**4. What a Shareholder Should Watch or Act On**\n* Monitor whether the company proceeds with an appeal and the eventual outcome before the appellate authority. \n* No immediate shareholder action is required.\n\n**5. One-Line Net Read**\n* **Neutral**: The total penalty of ~\u20b92.08 crore has no material financial or operational impact on a company of Pidilite\u2019s size, and the order is subject to appeal."
+  },
+  {
+   "s": "COALINDIA",
+   "n": "Coal India Limited",
+   "cat": "Bagging/Receiving of orders/contracts",
+   "when": "2026-12-09 20:18",
+   "sent": "positive",
+   "txt": "**1. Single Most Important Fact**\nCoal India Limited has received a Letter of Award (LoA) from Rajasthan Solar Park Development Company Limited to set up a 975 MW Solar PV Power Project integrated with a 2,540 MWh Battery Energy Storage System (BESS) at Pugal Solar Park, Bikaner, Rajasthan, with an estimated project cost of Rs. 8,000 Crore.\n\n---\n\n**2. Key Numbers Exactly as Stated**\n* **Estimated Project Cost:** Rs. 8,000 Crore\n* **Total Capacity:** 975 MW Solar PV (AC) and 635 MW / 2,540 MWh BESS across 4 projects\n  * **Lot-1:** 750 MW (3 \u00d7 250 MW plots) Solar PV + 495 MW / 1,980 MWh BESS @ **Rs 3.54/kWh**\n  * **Lot-2:** 225 MW (1 \u00d7 225 MW plot) Solar PV + 140 MW / 560 MWh BESS @ **Rs 3.42/kWh**\n* **Execution Period:** 24 months from signing of the Power Purchase Agreement (PPA).\n\n---\n\n**3. Management Guidance, Outlook, or Forward Statements**\n* No forward qualitative commentary or guidance was included. The stated next operational milestones are submitting required securities and payments per the LoA timelines, followed by signing the Implementation Support Agreement (ISA) and PPA.\n\n---\n\n**4. What a Shareholder Should Watch or Act On**\n* **PPA Execution:** Formal execution of the ISA and PPA, which triggers the 24-month execution clock.\n* **Capex & Funding:** Capital expenditure deployment and funding structure for the Rs. 8,000 Cr project.\n\n---\n\n**5. One-Line Net Read**\n* **Positive:** Significant expansion into renewable energy and energy storage, securing long-term contracted tariffs (~Rs 3.42\u20133.54/kWh) on a substantial Rs. 8,000 Cr project."
+  },
+  {
+   "s": "LT",
+   "n": "Larsen & Toubro Limited",
+   "cat": "Scheme of Arrangement",
+   "when": "2026-12-09 18:45",
+   "sent": "neutral",
+   "txt": "### 1. Single Most Important Fact\nThe NCLT (Mumbai Bench), vide order dated November 19, 2026 (rectified on December 2, 2026), dispensed with convening meetings of equity shareholders, secured creditors, and unsecured creditors of Larsen & Toubro Limited for the merger of its wholly owned subsidiary, L&T Power Development Limited, subject to issuing individual notices to all stakeholders (NCLT rejected L&T\u2019s request to fix a threshold limit for notices).\n\n---\n\n### 2. Key Numbers Exactly as Stated\n*(Note: As this is a Scheme of Amalgamation filing, no quarterly operating revenues/EBITDA/PAT are reported; the relevant capital and net-worth figures provided are detailed below)*\n\n* **Appointed Date:** April 1, 2026 *(rectified from May 1, 2026)*.\n* **Consideration:** Nil (Wholly-owned subsidiary; all shares held by L&T will be cancelled without issuance of any new shares or cash).\n* **L&T Power Development Limited (Transferor):**\n  * **Paid-up Share Capital:** \u20b92,289,66,32,050 (2,28,96,63,205 equity shares of \u20b910 each).\n  * **Pre-Scheme Net Worth (as of March 31, 2026):** \u20b92,703.12 crore (Equity Share Capital: \u20b92,289.00 crore + Reserves: \u20b9413.46 crore).\n  * **Creditors:** 0 secured creditors; 4 unsecured creditors (totaling \u20b91,20,92,166/-, paid off in full prior to filing).\n* **Larsen & Toubro Limited (Transferee):**\n  * **Paid-up Share Capital (as of August 26, 2026):** \u20b92,75,17,32,172 (1,37,58,66,086 equity shares of \u20b92 each).\n  * **Pre-Scheme Net Worth (as of March 31, 2026):** \u20b972,930.98 crore.\n  * **Post-Scheme Net Worth (as of March 31, 2026):** \u20b973,344.44 crore (net adjustment: +\u20b9413.46 crore).\n  * **Creditors (as of March 31, 2026):** 15 secured creditors (sanctioned limit \u20b930,250 crore); 1,08,250 unsecured creditors (outstanding dues of \u20b911,67,29,08,69,882/-).\n\n---\n\n### 3. Management Guidance / Forward Statements\n* The Transferee Company stated it will take necessary steps to comply with the NCLT's directions.\n* Rationales cited: The transferor company no longer carries on substantive business operations (power sector interests have been divested); amalgamation will consolidate residual assets/liabilities, streamline governance, centralize pending litigations, and reduce overheads.\n\n---\n\n### 4. What a Shareholder Should Watch or Act On\n* **Notices and Representations:** Individual notices will be dispatched via registered/speed post or email and published in newspapers. Stakeholders have **30 days from receipt** to submit any representations/objections to the NCLT.\n* **Next Steps:** Compliance affidavit of service to be filed within 10 working days after service; watch for the final petition for sanctioning the Scheme.\n\n---\n\n### 5. One-Line Net Read\n**Neutral**: Standard internal group-structure simplification merging a dormant, 100% subsidiary with zero equity dilution or cash outflow."
+  },
+  {
+   "s": "IDEA",
+   "n": "Vodafone Idea Limited",
+   "cat": "Action(s) taken or orders passed",
+   "when": "2026-12-09 18:19",
+   "sent": "negative",
+   "txt": "**1. Most Important Fact**\nVodafone Idea has received an order under Section 74 of the CGST/SGST/IGST Act, 2017 from the Additional Commissioner, CGST & CX, Mumbai Central, confirming a penalty of \u20b91,03,66,750 (~\u20b91.04 crore) along with applicable tax demand and interest, regarding alleged Input Tax Credit (ITC) claimed from suppliers whose registrations were cancelled in FY 2020-21.\n\n**2. Key Numbers Exactly as Stated**\n* **Penalty:** \u20b91,03,66,750/- (plus applicable demand and interest; exact tax demand and interest figures are not specified in the document).\n* **Relevant Period:** Financial Year 2020-21.\n* *(Note: No revenue, EBITDA, or net profit metrics are reported in this filing).*\n\n**3. Management Outlook / Forward Guidance**\n* The company stated that it does not agree with the order and \"will take appropriate action for rectification/reversal of the same.\"\n* The maximum financial impact is stated to be limited to the extent of the tax demand, interest, and penalty levied.\n\n**4. What a Shareholder Should Watch**\n* Any updates on rectification or legal appeal against the order and the final resolution/financial outflow.\n\n**5. One-Line Net Read**\n* **Neutral to very marginally negative:** The penalty amount (~\u20b91.04 crore plus demand/interest) is immaterial relative to the company's overall operational scale, though it remains a recurring tax friction point."
+  },
+  {
+   "s": "HFCL",
+   "n": "HFCL Limited",
+   "cat": "Outcome of Board Meeting",
+   "when": "2026-12-09 18:14",
+   "sent": "positive",
+   "txt": "Here is an equity research breakdown based strictly on the provided filing:\n\n### 1. Single Most Important Fact\nHFCL Limited\u2019s Board has approved a Scheme of Arrangement to **demerge its EPC and System Integration Business Undertaking into a wholly owned subsidiary, HFCL Connectivity Systems Limited (HCSL)**, which will be mirror-shareheld and separately listed on BSE and NSE. Eligible shareholders will receive **1 equity share of HCSL for every 10 equity shares held in HFCL**.\n\n---\n\n### 2. Key Numbers Exactly as Stated\n\n#### **Demerged Division Turnover (Standalone)**\n* **FY26 EPC Turnover:** \u20b91,661.63 crore (~36.70% of total standalone turnover).\n* **H1 FY27 EPC Turnover:** \u20b9416.39 crore (~11.00% of total standalone turnover).\n\n#### **Consolidated Financial Overview (\u20b9 in Crore)**\n*(Note: YoY/QoQ deltas not explicitly calculated in the filing tables; numbers reported as stated)*\n\n| Metric | FY25 | FY26 | H1 FY27 |\n| :--- | :---: | :---: | :---: |\n| **Revenue from Operations** | \u20b94,065 | \u20b94,949 | \u20b94,457 |\n| **EBITDA** | \u20b9507 | \u20b9827 | \u20b91,103 |\n| **EBITDA Margin** | 12.47% | 16.70% | 24.75% |\n| **PAT** | \u20b9173 | \u20b9329 | \u20b9640 |\n| **PAT Margin** | 4.26% | 6.66% | 14.36% |\n| **Total Order Book** | \u20b99,967 | \u20b921,206 | \u20b928,911 |\n\n#### **H1 FY27 Pro-Forma Split (Consolidated)**\n* **HFCL (Products & Defence):**\n  * Revenue: \u20b94,041 Cr (91% of total)\n  * Segment PBIT: \u20b91,199 Cr (Margin: 29.68%)\n  * EBITDA: \u20b91,309 Cr | PAT: \u20b9820 Cr\n  * Net Worth: \u20b93,372 Cr | Capital Employed: \u20b94,632 Cr\n* **HCSL (EPC Undertaking):**\n  * Revenue: \u20b9416 Cr (9% of total)\n  * Segment PBIT: -\u20b9210 Cr (Margin: -50.46%)\n  * EBITDA: -\u20b9206 Cr | PAT: -\u20b9180 Cr\n  * Net Worth: \u20b92,383 Cr (41.41% of demerged net worth) | Capital Employed: \u20b92,964 Cr\n* **Order Book Breakdown (as of H1 FY27 - \u20b928,911 Cr total):**\n  * Products: \u20b919,751 Cr\n  * EPC: \u20b99,160 Cr (Execution: \u20b94,090 Cr; O&M: \u20b95,070 Cr)\n\n---\n\n### 3. Management Guidance & Forward Outlook\n* **Timeline:** Demerger and listing of HCSL expected to be completed by **Q4 of FY28**.\n* **HFCL Limited Medium-Term Aspirations:**\n  * **Revenue:** >\u20b910,000 Cr by FY28.\n  * **EBITDA Margin:** 25\u201327% by FY28.\n  * **Exports:** >60% of revenue from FY27.\n  * **Defence Revenue:** \u20b91,000\u20131,500 Cr in FY28.\n  * **Capex:** ~\u20b9700 Cr in FY27 and ~\u20b91,200 Cr in FY28 (including preform backward integration).\n  * **ROCE Target:** >25% by FY28.\n* **HCSL Aspirations:**\n  * **Revenue:** >\u20b91,500 Cr by FY28.\n  * **EBITDA Margin:** 8\u201310% by FY28; asset-light model with \"hardly any capex\" and focus on working capital optimization.\n\n---\n\n### 4. What a Shareholder Should Watch or Act On\n* **Approvals Ahead:** The scheme requires clearances from SEBI/Stock Exchanges, Shareholders, Creditors, and the NCLT (Chandigarh Bench).\n* **Entitlement Ratio:** 1:10 share swap (1 share in HCSL for every 10 shares in HFCL). No cash consideration or change in parent share count.\n* **Capital Carve-out:** 41.41% of consolidated net worth (\u20b92,383 Cr) is being carved out to HCSL, which is currently loss-making at the PBIT/PAT level (PAT of -\u20b9180 Cr in H1 FY27).\n* **Record Date:** To be announced later post-NCLT/regulatory approvals.\n\n---\n\n### 5. One-Line Net Read\n**Positive for the parent company (HFCL):** Carving out the drag from the working-capital-heavy and currently loss-making EPC division will isolate HFCL as a high-margin (H1 FY27 EBITDA >24%), export-driven, product/defence play with a target ROCE >25%."
+  },
+  {
+   "s": "HFCL",
+   "n": "HFCL Limited",
+   "cat": "Press Release",
+   "when": "2026-12-09 17:51",
+   "sent": "positive",
+   "txt": "### 1. Single Most Important Fact\nHFCL Limited\u2019s Board has approved the demerger of its EPC and System Integration business into a wholly owned subsidiary, **HFCL Connectivity Systems Limited (HCSL)**, which will be separately listed on the BSE and NSE; HFCL shareholders will receive **1 equity share of HCSL (face value \u20b91) for every 10 equity shares held in HFCL (face value \u20b91)**.\n\n---\n\n### 2. Key Numbers Exactly as Stated\n\n#### Consolidated Historical & H1FY27 Financials\n| Metric | FY25 | FY26 | H1FY27 |\n| :--- | :---: | :---: | :---: |\n| **Revenue from Operations** | \u20b94,065 Cr | \u20b94,949 Cr | \u20b94,457 Cr |\n| **EBITDA** | \u20b9507 Cr | \u20b9827 Cr | \u20b91,103 Cr |\n| **EBITDA Margin** | 12.47% | 16.70% | 24.75% |\n| **PAT** | \u20b9173 Cr | \u20b9329 Cr | \u20b9640 Cr |\n| **PAT Margin** | 4.26% | 6.66% | 14.36% |\n| **Total Order Book** | \u20b99,967 Cr | \u20b921,206 Cr | \u20b928,911 Cr |\n\n*Note: Document does not state percentage YoY/QoQ deltas explicitly, but notes order book grew ~2.9x from FY25 to H1FY27.*\n\n#### H1FY27 Pro-Forma Segment Split (\u20b9 Crore)\n| Metric | HFCL (Products & Defence) | HCSL (EPC) | Total Consolidated |\n| :--- | :---: | :---: | :---: |\n| **Revenue** | \u20b94,041 (91%) | \u20b9416 (9%) | \u20b94,457 (100%) |\n| **PBIT** | \u20b91,199 (29.68% margin) | -\u20b9210 (-50.46% margin) | \u20b9989 |\n| **EBITDA** | \u20b91,309 | -\u20b9206 | \u20b91,103 |\n| **PAT** | \u20b9820 | -\u20b9180 | \u20b9640 |\n| **Net Worth** | \u20b93,372 | \u20b92,383 (41.41%) | \u20b95,755 |\n| **Capital Employed** | \u20b94,632 | \u20b92,964 | \u20b97,596 |\n\n#### Order Book & Standalone Data\n- **Order Book Split (Sep 2026 / H1FY27):** Products: \u20b919,751 Cr; EPC: \u20b99,160 Cr (Execution: \u20b94,090 Cr; O&M: \u20b95,070 Cr).\n- **Standalone EPC Turnover:** FY26: \u20b91,661.63 Cr (~36.70% of standalone turnover); H1 ended Sep 30, 2026: \u20b9416.39 Cr (~11.00% of standalone turnover).\n- **Defence export order book:** ~\u20b91,600 Cr confirmed export order book via aerospace business being acquired.\n\n---\n\n### 3. Management Guidance and Outlook\n- **HFCL Limited (post-demerger medium-term aspirations):**\n  - Revenue: **>\u20b910,000 Cr by FY28**.\n  - EBITDA Margin: **25\u201327% by FY28**.\n  - Exports: **>60% from FY27**.\n  - Defence Revenue: **\u20b91,000\u20131,500 Cr in FY28**.\n  - Capex & Integration: **~\u20b9700 Cr in FY27** and **~\u20b91,200 Cr in FY28** (including preform backward integration).\n  - ROCE Target: **>25% by FY28**.\n- **HCSL (EPC medium-term aspirations):**\n  - Revenue: **>\u20b91,500 Cr by FY28**.\n  - EBITDA Margin: **8\u201310%**.\n  - Capex: **Asset-light; hardly any capex**; focus on optimizing working capital days.\n\n---\n\n### 4. What a Shareholder Should Watch or Act On\n- **Share Allotment:** Entitlement of 1 HCSL share for every 10 HFCL shares held as on the Record Date (yet to be determined).\n- **Execution & Timeline:** Demerger process and listing of HCSL is expected to be completed by **Q4 FY28**.\n- **Approvals Required:** Pending regulatory approvals from BSE, NSE, SEBI, NCLT (Chandigarh Bench), as well as shareholder and creditor consents.\n- **Fundamental Separation:** HFCL sheds a currently loss-making, working-capital-intensive EPC business (HCSL had a -\u20b9210 Cr PBIT in H1FY27) to become a high-margin, product- and technology-focused pure-play.\n\n---\n\n### 5. One-Line Net Read\n**Positive**: Carving out the drag of the capital-heavy, currently loss-making EPC segment will immediately boost HFCL's margin profile and return ratios while unlocking value through two pure-play listed entities."
+  },
+  {
+   "s": "HFCL",
+   "n": "HFCL Limited",
+   "cat": "Demerger",
+   "when": "2026-12-09 17:44",
+   "sent": "positive",
+   "txt": "Here is the concise summary based strictly on the regulatory filing:\n\n### 1. The Single Most Important Fact\nThe Board of Directors of HFCL Limited approved a Scheme of Arrangement to **demerge its EPC and System Integration Business Undertaking into its wholly owned subsidiary, HFCL Connectivity Systems Limited (HCSL)**, which will be separately listed on BSE and NSE. Existing shareholders will receive **1 fully paid equity share of HCSL (FV \u20b91) for every 10 equity shares of HFCL (FV \u20b91) held** on the Record Date.\n\n---\n\n### 2. Key Numbers Exactly as Stated\n\n#### Financial Performance Snapshot (Consolidated)\n| Metric | FY25 | FY26 | H1 FY27 |\n| :--- | :---: | :---: | :---: |\n| **Revenue from operations** | \u20b94,065 Cr | \u20b94,949 Cr | \u20b94,457 Cr |\n| **EBITDA** | \u20b9507 Cr | \u20b9827 Cr | \u20b91,103 Cr |\n| **EBITDA Margin** | 12.47% | 16.70% | 24.75% |\n| **PAT** | \u20b9173 Cr | \u20b9329 Cr | \u20b9640 Cr |\n| **PAT Margin** | 4.26% | 6.66% | 14.36% |\n| **Total Order Book** | \u20b99,967 Cr | \u20b921,206 Cr | \u20b928,911 Cr |\n\n*(Note: Order book grew ~2.9x from FY25 to H1 FY27. No explicit YoY/QoQ percentage deltas were calculated in the text).*\n\n#### H1 FY27 Pro-Forma Split (Resulting Entities)\n| Metric | HFCL (Remaining - Products & Defence) | HCSL (Demerged - EPC) | Total |\n| :--- | :---: | :---: | :---: |\n| **Revenue** | \u20b94,041 Cr (91%) | \u20b9416 Cr (9%) | \u20b94,457 Cr (100%) |\n| **PBIT / Segment Result** | \u20b91,199 Cr | -\u20b9210 Cr | \u20b9989 Cr |\n| **PBIT Margin** | 29.68% | -50.46% | \u2014 |\n| **EBITDA** | \u20b91,309 Cr | -\u20b9206 Cr | \u20b91,103 Cr |\n| **PAT** | \u20b9820 Cr | -\u20b9180 Cr | \u20b9640 Cr |\n| **Net Worth** | \u20b93,372 Cr | \u20b92,383 Cr (41.41%) | \u20b95,755 Cr |\n| **Capital Employed** | \u20b94,632 Cr | \u20b92,964 Cr | \u20b97,596 Cr |\n| **Order Book** | \u20b919,751 Cr *(excl. \u20b91,600 Cr aerostructures)* | \u20b99,160 Cr | \u20b928,911 Cr |\n\n---\n\n### 3. Management Guidance and Medium-Term Aspirations\n\n* **HFCL Limited (Remaining Products/Defence Business):**\n  * **Revenue:** >\u20b910,000 Cr by FY28.\n  * **EBITDA Margin:** 25\u201327% by FY28.\n  * **Exports:** >60% from FY27 (stands at ~63% in H1 FY27).\n  * **Defence Revenue:** \u20b91,000\u20131,500 Cr in FY28.\n  * **ROCE Target:** >25% by FY28.\n  * **Capex & Integration:** ~\u20b9700 Cr in FY27 and ~\u20b91,200 Cr in FY28 (including backward integration into preform).\n* **HCSL (Demerged EPC Business):**\n  * **Revenue:** >\u20b91,500 Cr by FY28.\n  * **EBITDA Margin:** 8\u201310% by FY28; improving O&M annuity revenue.\n  * **Capex:** Asset-light; \"hardly any capex.\"\n  * **Strategy:** Selective margin-focused bidding and optimizing working capital days.\n\n---\n\n### 4. What a Shareholder Should Watch or Act On\n* **Share Entitlement / Ratio:** Entitled to 1 share of HCSL for every 10 shares of HFCL; no cash outlay required.\n* **Timeline to Listing:** The demerger and listing of HCSL on BSE/NSE is expected to be completed around **Q4 FY28**, subject to NCLT (Chandigarh Bench), stock exchange observation letters, SEBI, shareholder, and creditor approvals.\n* **Separation of Loss-Making Division:** EPC generated a loss at the PBIT/PAT level (-\u20b9180 Cr PAT in H1 FY27); track whether HFCL standalone immediately commands margin re-rating, while watching HCSL's execution on its \u20b99,160 Cr EPC order book.\n\n---\n\n### 5. One-Line Net Read\n**Positive**: Removes the conglomerate discount by hiving off the capital-heavy, drag-on-profitability EPC segment (-\u20b9206 Cr EBITDA in H1 FY27) into a separate entity, leaving core HFCL as a high-margin (~25\u201330%), product- and export-driven business with strong growth targets (>\u20b910,000 Cr revenue by FY28)."
+  },
+  {
+   "s": "SHAKTIPUMP",
+   "n": "Shakti Pumps (India) Limited",
+   "cat": "Acquisition",
+   "when": "2026-12-09 17:29",
+   "sent": "positive",
+   "txt": "**1. Most Important Fact**\nShakti Pumps (India) Limited is investing **Rs. 16.00 Crores** (via cash subscription of equity shares) into its wholly owned subsidiary, **Shakti Energy Solutions Limited**, to set up a greenfield high-efficiency Solar DCR cell and Solar PV modules manufacturing plant in Pithampur, Madhya Pradesh, with a capacity of **2.20 GW**.\n\n---\n\n**2. Key Numbers Exactly as Stated**\n* **Investment Amount / Cost of Acquisition:** Rs. 16,00,00,000/- (Rupees Sixteen Crores Only)\n* **Planned Plant Capacity:** 2.20 GW\n* **Historical Turnover of Shakti Energy Solutions Limited:**\n  * **FY 2026:** Rs. 239.11 Crores\n  * **FY 2025:** Rs. 216.53 Crores\n  * **FY 2024:** Rs. 139.59 Crores\n  *(Note: YoY deltas, EBITDA, and PAT are not disclosed in the document)*\n\n---\n\n**3. Management Guidance / Forward Statements**\n* The subsidiary is establishing a *\"greenfield high efficiency Solar DCR cell and Solar PV modules manufacturing plant in Pithampur, Madhya Pradesh, with a production capacity of 2.20 GW.\"*\n* Equity shares in the wholly owned subsidiary *\"will be issued time to time as per the agreement.\"*\n\n---\n\n**4. What a Shareholder Should Watch or Act on**\n* **Execution & Timelines:** Progress and commercial commissioning of the 2.20 GW Solar DCR cell and module manufacturing facility in Pithampur.\n* **Capital Outlay:** Potential future equity or debt infusions required beyond this initial Rs. 16 Crore tranche to fund the 2.20 GW capex.\n* **Backward Integration:** Potential impact on margins and component self-sufficiency for Shakti Pumps' core solar pump business.\n\n---\n\n**5. One-Line Net Read**\n**Positive**: Strengthens backward integration into solar cell/module manufacturing (2.20 GW capacity) via its expanding wholly owned subsidiary."
+  },
+  {
+   "s": "EMCURE",
+   "n": "Emcure Pharmaceuticals Limited",
+   "cat": "Action(s) initiated or orders passed",
+   "when": "2026-12-09 16:32",
+   "sent": "neutral",
+   "txt": "**1. Most Important Fact**  \nThe Regional Director (Western Region-II), Ministry of Corporate Affairs, Mumbai, has compounded Emcure\u2019s historical violation of Section 188 of the Companies Act, 2013 (entering into certain Related Party Transactions in FY 2014\u201315 and FY 2015\u201316 without prior shareholder approval) upon payment of a compounding fee, closing the matter.\n\n**2. Key Numbers Exactly as Stated**  \n* *Operating/Financial Metrics (Revenue, EBITDA, PAT):* None reported in the filing.  \n* *Compounding Fee:* Aggregate of \u20b914,00,000 (calculated at \u20b91,00,000 per year per applicant across 7 applicants: current/former Directors and Company Secretaries).  \n* *Company Cash Outflow:* Nil (the applicants paid the compounding fee entirely from their personal funds).\n\n**3. Management Guidance & Forward Statements**  \n* Management stated: *\"There is no material impact on the Company\u2019s financials, operations or other activities, due to the said Order.\"*\n\n**4. What a Shareholder Should Watch or Act On**  \n* No shareholder action required. The filing formally closes an old procedural non-compliance matter from FY15\u2013FY16 with zero financial liability to the listed entity.\n\n**5. One-Line Net Read**  \n* **Neutral**: Settles an old legacy compliance matter with a minor penalty borne entirely by the individuals involved, leaving operations and financials unaffected."
+  }
+ ],
  "movers": {
   "gainers": [
    {
@@ -803,29 +884,28 @@
  "fiidii": [
   {
    "cat": "DII",
-   "date": "09-Dec-2026",
-   "net": "-654.44",
-   "buy": "14969.54",
-   "sell": "15623.98"
+   "date": "10-Dec-2026",
+   "net": "3944.39",
+   "buy": "18962.28",
+   "sell": "15017.89"
   },
   {
    "cat": "FII/FPI",
-   "date": "09-Dec-2026",
-   "net": "3412.23",
-   "buy": "21051.96",
-   "sell": "17639.73"
+   "date": "10-Dec-2026",
+   "net": "4985.56",
+   "buy": "19896.43",
+   "sell": "14910.87"
   }
  ],
  "pcr": {
   "NIFTY": {
-   "all": 0.997,
-   "all_prev": 0.946,
-   "vol": 1.008,
-   "near": 0.896,
+   "all": 0.774,
+   "all_prev": 0.997,
+   "vol": 1.01,
+   "near": 0.608,
    "near_exp": "2026-12-15",
-   "near_prev": 0.897,
+   "near_prev": 0.896,
    "series": [
-    0.878,
     0.814,
     1.113,
     1.046,
@@ -854,18 +934,18 @@
     0.894,
     0.987,
     0.946,
-    0.997
+    0.997,
+    0.774
    ]
   },
   "BANKNIFTY": {
-   "all": 0.946,
-   "all_prev": 0.94,
-   "vol": 0.917,
-   "near": 0.915,
+   "all": 0.937,
+   "all_prev": 0.946,
+   "vol": 1.006,
+   "near": 0.902,
    "near_exp": "2026-12-29",
    "near_prev": 0.915,
    "series": [
-    0.932,
     0.881,
     0.834,
     0.663,
@@ -894,210 +974,211 @@
     0.894,
     0.998,
     0.94,
-    0.946
+    0.946,
+    0.937
    ]
   },
-  "date": "2026-12-09"
+  "date": "2026-12-10"
  },
  "flows": [
   {
-   "s": "SWIGGY",
+   "s": "MPHASIS",
    "kind": "bulk",
-   "who": "GRAVITON RESEARCH CAPITAL LLP",
+   "who": "BCP TOPCO IX PTE. LTD.",
    "bs": "SELL",
-   "qty": 16612662,
-   "px": 185.89,
-   "val": 308.81,
-   "mine": true
+   "qty": 22630244,
+   "px": 2450.1,
+   "val": 5544.64,
+   "mine": false
   },
   {
-   "s": "SWIGGY",
+   "s": "MPHASIS",
+   "kind": "block",
+   "who": "BCP TOPCO IX PTE. LTD.",
+   "bs": "SELL",
+   "qty": 22630244,
+   "px": 2450.1,
+   "val": 5544.64,
+   "mine": false
+  },
+  {
+   "s": "MEESHO",
    "kind": "bulk",
-   "who": "GRAVITON RESEARCH CAPITAL LLP",
+   "who": "PEAK XV PARTNERS INVESTMENTS V",
+   "bs": "SELL",
+   "qty": 35000000,
+   "px": 266.51,
+   "val": 932.78,
+   "mine": false
+  },
+  {
+   "s": "MEESHO",
+   "kind": "bulk",
+   "who": "ELEVATION CAPITAL V LIMITED",
+   "bs": "SELL",
+   "qty": 35000000,
+   "px": 266.51,
+   "val": 932.78,
+   "mine": false
+  },
+  {
+   "s": "MEESHO",
+   "kind": "block",
+   "who": "PEAK XV PARTNERS INVESTMENTS V",
+   "bs": "SELL",
+   "qty": 35000000,
+   "px": 266.51,
+   "val": 932.78,
+   "mine": false
+  },
+  {
+   "s": "MEESHO",
+   "kind": "block",
+   "who": "ELEVATION CAPITAL V LIMITED",
+   "bs": "SELL",
+   "qty": 35000000,
+   "px": 266.51,
+   "val": 932.78,
+   "mine": false
+  },
+  {
+   "s": "MPHASIS",
+   "kind": "bulk",
+   "who": "ICICI PRUDENTIAL MUTUAL FUND",
    "bs": "BUY",
-   "qty": 16522142,
-   "px": 185.13,
-   "val": 305.87,
-   "mine": true
-  },
-  {
-   "s": "PAYTM",
-   "kind": "bulk",
-   "who": "SAIF III MAURITIUS COMPANY LIMITED",
-   "bs": "SELL",
-   "qty": 7650828,
-   "px": 1709.15,
-   "val": 1307.64,
+   "qty": 2673000,
+   "px": 2450.1,
+   "val": 654.91,
    "mine": false
   },
   {
-   "s": "PAYTM",
+   "s": "MPHASIS",
    "kind": "block",
-   "who": "SAIF III MAURITIUS COMPANY LIMITED",
-   "bs": "SELL",
-   "qty": 7650828,
-   "px": 1709.15,
-   "val": 1307.64,
+   "who": "ICICI PRUDENTIAL MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 2673000,
+   "px": 2450.1,
+   "val": 654.91,
    "mine": false
   },
   {
-   "s": "PAYTM",
+   "s": "MPHASIS",
    "kind": "bulk",
-   "who": "SAIF PARTNERS INDIA IV LIMITED",
-   "bs": "SELL",
-   "qty": 3248031,
-   "px": 1709.15,
-   "val": 555.14,
+   "who": "BNP PARIBAS ARBITRAGE",
+   "bs": "BUY",
+   "qty": 2251000,
+   "px": 2450.1,
+   "val": 551.52,
    "mine": false
   },
   {
-   "s": "PAYTM",
+   "s": "MPHASIS",
    "kind": "block",
-   "who": "SAIF PARTNERS INDIA IV LIMITED",
-   "bs": "SELL",
-   "qty": 3248031,
-   "px": 1709.15,
-   "val": 555.14,
+   "who": "BNP PARIBAS ARBITRAGE",
+   "bs": "BUY",
+   "qty": 2251000,
+   "px": 2450.1,
+   "val": 551.52,
    "mine": false
   },
   {
-   "s": "PAYTM",
+   "s": "MPHASIS",
+   "kind": "bulk",
+   "who": "SOCIETE GENERALE",
+   "bs": "BUY",
+   "qty": 2139000,
+   "px": 2450.1,
+   "val": 524.08,
+   "mine": false
+  },
+  {
+   "s": "MPHASIS",
    "kind": "block",
    "who": "SOCIETE GENERALE",
    "bs": "BUY",
-   "qty": 2490584,
-   "px": 1709.15,
-   "val": 425.68,
+   "qty": 2139000,
+   "px": 2450.1,
+   "val": 524.08,
    "mine": false
   },
   {
-   "s": "PAYTM",
+   "s": "MPHASIS",
+   "kind": "bulk",
+   "who": "SBI LIFE INSURANCE COMPANY LIMITED",
+   "bs": "BUY",
+   "qty": 1630000,
+   "px": 2450.1,
+   "val": 399.37,
+   "mine": false
+  },
+  {
+   "s": "MPHASIS",
+   "kind": "bulk",
+   "who": "EDELWEISS MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 1630000,
+   "px": 2450.1,
+   "val": 399.37,
+   "mine": false
+  },
+  {
+   "s": "MPHASIS",
    "kind": "block",
+   "who": "SBI LIFE INSURANCE COMPANY LIMITED",
+   "bs": "BUY",
+   "qty": 1630000,
+   "px": 2450.1,
+   "val": 399.37,
+   "mine": false
+  },
+  {
+   "s": "MPHASIS",
+   "kind": "block",
+   "who": "EDELWEISS MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 1630000,
+   "px": 2450.1,
+   "val": 399.37,
+   "mine": false
+  },
+  {
+   "s": "MPHASIS",
+   "kind": "bulk",
+   "who": "TATA MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 1490000,
+   "px": 2450.1,
+   "val": 365.06,
+   "mine": false
+  },
+  {
+   "s": "MPHASIS",
+   "kind": "block",
+   "who": "TATA MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 1490000,
+   "px": 2450.1,
+   "val": 365.06,
+   "mine": false
+  },
+  {
+   "s": "MEESHO",
+   "kind": "block",
+   "who": "SOCIETE GENERALE - ODI",
+   "bs": "BUY",
+   "qty": 13473959,
+   "px": 266.51,
+   "val": 359.09,
+   "mine": false
+  },
+  {
+   "s": "MPHASIS",
+   "kind": "bulk",
    "who": "MORGAN STANLEY ASIA SINGAPORE PTE",
    "bs": "BUY",
-   "qty": 2057440,
-   "px": 1709.15,
-   "val": 351.65,
-   "mine": false
-  },
-  {
-   "s": "PAYTM",
-   "kind": "block",
-   "who": "BNP PARIBAS FINANCIAL MARKETS",
-   "bs": "BUY",
-   "qty": 1624295,
-   "px": 1709.15,
-   "val": 277.62,
-   "mine": false
-  },
-  {
-   "s": "PAYTM",
-   "kind": "block",
-   "who": "GHISALLO MASTER FUND LP",
-   "bs": "BUY",
-   "qty": 1461867,
-   "px": 1709.15,
-   "val": 249.85,
-   "mine": false
-  },
-  {
-   "s": "PAYTM",
-   "kind": "block",
-   "who": "MORGAN STANLEY ASIA SINGAPORE PTE",
-   "bs": "BUY",
-   "qty": 1044804,
-   "px": 1709.15,
-   "val": 178.57,
-   "mine": false
-  },
-  {
-   "s": "DATAPATTNS",
-   "kind": "bulk",
-   "who": "GRAVITON RESEARCH CAPITAL LLP",
-   "bs": "SELL",
-   "qty": 307755,
-   "px": 4744.3,
-   "val": 146.01,
-   "mine": false
-  },
-  {
-   "s": "DATAPATTNS",
-   "kind": "bulk",
-   "who": "GRAVITON RESEARCH CAPITAL LLP",
-   "bs": "BUY",
-   "qty": 306802,
-   "px": 4744.76,
-   "val": 145.57,
-   "mine": false
-  },
-  {
-   "s": "PAYTM",
-   "kind": "block",
-   "who": "ELEVATION CAPITAL V FII HOLDINGS LIMIT",
-   "bs": "SELL",
-   "qty": 801141,
-   "px": 1709.15,
-   "val": 136.93,
-   "mine": false
-  },
-  {
-   "s": "BLACKBUCK",
-   "kind": "bulk",
-   "who": "SBI MUTUAL FUND",
-   "bs": "BUY",
-   "qty": 2700000,
-   "px": 505.0,
-   "val": 136.35,
-   "mine": false
-  },
-  {
-   "s": "BLACKBUCK",
-   "kind": "bulk",
-   "who": "ACCEL INDIA IV (MAURITIUS) LIMITED",
-   "bs": "SELL",
-   "qty": 2700000,
-   "px": 505.0,
-   "val": 136.35,
-   "mine": false
-  },
-  {
-   "s": "BLACKBUCK",
-   "kind": "block",
-   "who": "SBI MUTUAL FUND",
-   "bs": "BUY",
-   "qty": 2700000,
-   "px": 505.0,
-   "val": 136.35,
-   "mine": false
-  },
-  {
-   "s": "BLACKBUCK",
-   "kind": "block",
-   "who": "ACCEL INDIA IV (MAURITIUS) LIMITED",
-   "bs": "SELL",
-   "qty": 2700000,
-   "px": 505.0,
-   "val": 136.35,
-   "mine": false
-  },
-  {
-   "s": "TATAELXSI",
-   "kind": "bulk",
-   "who": "GRAVITON RESEARCH CAPITAL LLP",
-   "bs": "BUY",
-   "qty": 324082,
-   "px": 4106.52,
-   "val": 133.08,
-   "mine": false
-  },
-  {
-   "s": "TATAELXSI",
-   "kind": "bulk",
-   "who": "GRAVITON RESEARCH CAPITAL LLP",
-   "bs": "SELL",
-   "qty": 322967,
-   "px": 4116.18,
-   "val": 132.94,
+   "qty": 1316000,
+   "px": 2450.1,
+   "val": 322.43,
    "mine": false
   }
  ]
