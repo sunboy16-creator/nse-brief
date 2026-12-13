@@ -1,5 +1,5 @@
 {
- "generated": "12-Dec-2026 05:32",
+ "generated": "13-Dec-2026 06:28",
  "market_date": "2026-12-11",
  "stocks": [
   {
@@ -560,8 +560,8 @@
  ],
  "perf": {
   "n": 76,
-  "day": 0.53,
-  "overall": 27.09
+  "day": 0.4,
+  "overall": 27.18
  },
  "wperf": {
   "n": 9,
@@ -570,14 +570,14 @@
  "mf": [
   {
    "who": "KB",
-   "overall": 58.82,
-   "day": 0.43,
+   "overall": 58.92,
+   "day": 0.54,
    "funds": 10
   },
   {
    "who": "PT",
-   "overall": 34.18,
-   "day": 0.19,
+   "overall": 34.28,
+   "day": 0.32,
    "funds": 8
   }
  ],
@@ -597,22 +597,6 @@
    "when": "2026-12-11 12:42",
    "sent": "neutral",
    "txt": "**1. Single Most Important Fact**  \nThe Debenture Allotment Committee of Bajaj Housing Finance Limited has approved the allotment of 1,05,318 Secured Redeemable Non-Convertible Debentures (NCDs) on a private placement basis, raising an aggregate of \u20b91,058.8860 crore (including discount and accrued interest).\n\n---\n\n**2. Key Numbers Exactly as Stated**  \n* **Number of NCDs Allotted:** 1,05,318  \n* **Face Value:** \u20b91,00,000 each  \n* **Total Issue Size:** \u20b91,058.8860 crore  \n* **Coupon/Interest Rate:** 8.68% p.a. (payable annually, first payment on November 4, 2027)  \n* **Tenure:** 3,616 days (Residual)  \n* **Allotment Date:** December 11, 2026 *(Note: As stated in the document)*  \n* **Maturity Date:** November 4, 2036  \n* **ISIN:** INE377Y07706 (Re-issue)  \n* **Security Cover:** 1.00 time the aggregate outstanding value (first pari-passu charge on book debts/loan receivables)  \n*(Note: Operating metrics like revenue, EBITDA, or PAT are not present in this allotment filing).*\n\n---\n\n**3. Management Guidance or Outlook**  \n* None stated in the document.\n\n---\n\n**4. What a Shareholder Should Watch or Act on**  \n* **No action required.**  \n* **Watch:** Listing of these NCDs on the Wholesale Debt Market Segment of BSE Limited, and the impact of long-term debt additions on the company's borrowing cost and balance sheet leverage.\n\n---\n\n**5. One-Line Net Read**  \n* **Neutral:** Routine debt fundraising on a private placement basis to support ongoing lending operations."
-  },
-  {
-   "s": "BEL",
-   "n": "Bharat Electronics Limited",
-   "cat": "Bagging/Receiving of orders/contracts",
-   "when": "2026-12-10 15:14",
-   "sent": "positive",
-   "txt": "**1. Single Most Important Fact**\nBharat Electronics Limited (BEL) has secured additional orders worth \u20b9755 Crore since its prior disclosure on 13th November, 2026.\n\n**2. Key Numbers Exactly as Stated**\n* **Order Value:** \u20b9755 Crore (additional orders received).\n* *Note:* No revenue, EBITDA, PAT, margin figures, execution timelines, or YoY/QoQ deltas were provided in the filing.\n\n**3. Management Guidance & Forward Statements**\n* None stated in the document. The filing lists the scope of major orders received: electronic warfare, communication equipment, avionics, electro-optics, tank sub-systems, jammers, batteries, components, upgrades, spares, and services.\n\n**4. What a Shareholder Should Watch or Act On**\n* Track the cumulative order book buildup and execution pace over subsequent quarters, as this contract adds to BEL's pipeline across multiple core defense electronics domains.\n\n**5. One-Line Net Read**\n* **Positive**: Steady, incremental order inflow (\u20b9755 Crore) reinforcing revenue visibility across BEL's diversified defense electronics portfolio."
-  },
-  {
-   "s": "PIDILITIND",
-   "n": "Pidilite Industries Limited",
-   "cat": "Action(s) taken or orders passed",
-   "when": "2026-12-10 12:14",
-   "sent": "neutral",
-   "txt": "**1. Most Important Fact**\nPidilite Industries has received an Order-in-Original (dated December 9, 2026 / received December 9, 2026) from the Office of the Assistant Commissioner, CGST & Central Excise, Division-XI (Vapi-III), Surat Commissionerate, imposing total GST penalties of \u20b92,07,70,663 under the CGST Act, 2017.\n\n**2. Key Numbers Exactly as Stated**\n* **Penalty (FY 2020\u201321 to FY 2023\u201324):** Rs. 1,04,56,633/-\n* **Penalty (FY 2024\u201325 and FY 2025\u201326):** Rs. 1,03,14,030/-\n* *(No revenue, EBITDA, PAT, or operational financial figures are reported in this filing).*\n\n**3. Management Guidance / Forward Statements**\n* The order is appealable; the company is reviewing it and evaluating next steps.\n* The company stated it *\"will make an assessment to exercise its right to appeal to the highest authority as permitted in law.\"*\n* Management confirmed: *\"There is no material impact on financials, operations or other activities of the Company.\"*\n\n**4. What a Shareholder Should Watch or Act On**\n* Monitor whether the company proceeds with an appeal and the eventual outcome before the appellate authority. \n* No immediate shareholder action is required.\n\n**5. One-Line Net Read**\n* **Neutral**: The total penalty of ~\u20b92.08 crore has no material financial or operational impact on a company of Pidilite\u2019s size, and the order is subject to appeal."
   }
  ],
  "movers": {
