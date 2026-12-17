@@ -1,230 +1,160 @@
 {
- "generated": "16-Dec-2026 06:22",
- "market_date": "2026-12-15",
+ "generated": "17-Dec-2026 09:55",
+ "market_date": "2026-12-16",
  "stocks": [
   {
-   "s": "SWIGGY",
-   "n": "Swiggy Limited",
-   "c": 5.78,
-   "d": 17.8,
-   "p": 216.02
+   "s": "PARAS",
+   "n": "Paras Defence and Space Technologies Lim",
+   "c": 5.09,
+   "d": 17.2,
+   "p": 1516.2
   },
   {
-   "s": "HFCL",
-   "n": "HFCL Limited",
-   "c": 2.85,
-   "d": 50.2,
-   "p": 183.15
+   "s": "ABDL",
+   "n": "Allied Blenders and Distillers Limited",
+   "c": 4.08,
+   "d": 41.2,
+   "p": 831.0
   },
   {
-   "s": "ROUTE",
-   "n": "ROUTE MOBILE LIMITED",
-   "c": 2.74,
-   "d": 31.4,
-   "p": 444.65
+   "s": "IDEAFORGE",
+   "n": "Ideaforge Technology Limited",
+   "c": 2.7,
+   "d": 27.8,
+   "p": 851.4
   },
   {
-   "s": "SBILIFE",
-   "n": "SBI Life Insurance Company Limited",
-   "c": 2.2,
-   "d": 46.3,
-   "p": 1813.0
+   "s": "TRITURBINE",
+   "n": "Triveni Turbine Limited",
+   "c": 2.01,
+   "d": 41.3,
+   "p": 474.0
   },
   {
-   "s": "LT",
-   "n": "Larsen & Toubro Limited",
-   "c": 2.05,
-   "d": 53.0,
-   "p": 4261.0
-  },
-  {
-   "s": "IOLCP",
-   "n": "IOL Chemicals and Pharmaceuticals Limite",
-   "c": 1.95,
-   "d": 36.6,
-   "p": 171.11
-  },
-  {
-   "s": "NYKAA",
-   "n": "FSN E-Commerce Ventures Limited",
-   "c": 1.87,
-   "d": 57.9,
-   "p": 376.8
-  },
-  {
-   "s": "IDEA",
-   "n": "Vodafone Idea Limited",
-   "c": 1.41,
-   "d": 23.2,
-   "p": 11.5
-  },
-  {
-   "s": "SHAKTIPUMP",
-   "n": "Shakti Pumps (India) Limited",
-   "c": 1.36,
-   "d": 37.3,
-   "p": 354.9
-  },
-  {
-   "s": "ANTHEM",
-   "n": "Anthem Biosciences Limited",
-   "c": 1.28,
-   "d": 55.7,
-   "p": 1036.7
-  },
-  {
-   "s": "TRENT",
-   "n": "Trent Limited",
-   "c": 1.27,
-   "d": 56.6,
-   "p": 3204.2
-  },
-  {
-   "s": "AARTIIND",
-   "n": "Aarti Industries Limited",
-   "c": 1.14,
-   "d": 42.8,
-   "p": 444.2
-  },
-  {
-   "s": "IGIL",
-   "n": "International Gemological Institute Limi",
-   "c": 1.12,
-   "d": 54.5,
-   "p": 467.65
-  },
-  {
-   "s": "DEEPAKNTR",
-   "n": "Deepak Nitrite Limited",
-   "c": 1.01,
-   "d": 56.0,
-   "p": 1620.2
-  },
-  {
-   "s": "TECHM",
-   "n": "Tech Mahindra Limited",
-   "c": 0.99,
-   "d": 45.8,
-   "p": 958.35
-  },
-  {
-   "s": "IPCALAB",
-   "n": "IPCA Laboratories Limited",
-   "c": 0.94,
-   "d": 58.1,
-   "p": 1784.3
-  },
-  {
-   "s": "ETERNAL",
-   "n": "ETERNAL LIMITED",
-   "c": 0.81,
-   "d": 51.1,
-   "p": 408.6
-  },
-  {
-   "s": "HDBFS",
-   "n": "HDB Financial Services Limited",
-   "c": 0.77,
-   "d": 50.3,
-   "p": 528.15
-  },
-  {
-   "s": "IRCTC",
-   "n": "Indian Railway Catering And Tourism Corp",
-   "c": 0.72,
-   "d": 56.3,
-   "p": 442.05
-  },
-  {
-   "s": "TCS",
-   "n": "Tata Consultancy Services Limited",
-   "c": 0.59,
-   "d": 44.0,
-   "p": 2630.0
-  },
-  {
-   "s": "BEL",
-   "n": "Bharat Electronics Limited",
-   "c": 0.59,
-   "d": 49.8,
-   "p": 426.9
-  },
-  {
-   "s": "LGEINDIA",
-   "n": "LG Electronics India Limited",
-   "c": 0.51,
-   "d": 52.2,
-   "p": 1764.3
-  },
-  {
-   "s": "SBIFUNDS",
-   "n": "SBI Funds Management Limited",
-   "c": 0.39,
-   "d": 62.0,
-   "p": 530.15
-  },
-  {
-   "s": "TITAN",
-   "n": "Titan Company Limited",
-   "c": 0.32,
-   "d": 53.1,
-   "p": 4784.5
-  },
-  {
-   "s": "DIXON",
-   "n": "Dixon Technologies (India) Limited",
-   "c": 0.28,
-   "d": 24.1,
-   "p": 12605.0
-  },
-  {
-   "s": "PNB",
-   "n": "Punjab National Bank",
-   "c": 0.18,
-   "d": 44.3,
-   "p": 145.15
+   "s": "BAJAJHFL",
+   "n": "Bajaj Housing Finance Limited",
+   "c": 1.97,
+   "d": 46.2,
+   "p": 78.19
   },
   {
    "s": "IEX",
    "n": "Indian Energy Exchange Limited",
-   "c": 0.11,
-   "d": 53.6,
-   "p": 109.44
+   "c": 1.88,
+   "d": 48.4,
+   "p": 111.5
   },
   {
-   "s": "IOC",
-   "n": "Indian Oil Corporation Limited",
-   "c": 0.05,
-   "d": 55.3,
-   "p": 146.05
+   "s": "SWIGGY",
+   "n": "Swiggy Limited",
+   "c": 1.51,
+   "d": 16.1,
+   "p": 219.28
+  },
+  {
+   "s": "LGEINDIA",
+   "n": "LG Electronics India Limited",
+   "c": 1.38,
+   "d": 49.4,
+   "p": 1788.6
+  },
+  {
+   "s": "BHARTIHEXA",
+   "n": "Bharti Hexacom Limited",
+   "c": 1.22,
+   "d": 53.8,
+   "p": 1510.6
+  },
+  {
+   "s": "SBIFUNDS",
+   "n": "SBI Funds Management Limited",
+   "c": 1.03,
+   "d": 53.1,
+   "p": 535.6
+  },
+  {
+   "s": "IPCALAB",
+   "n": "IPCA Laboratories Limited",
+   "c": 0.89,
+   "d": 62.4,
+   "p": 1800.1
+  },
+  {
+   "s": "TMCV",
+   "n": "Tata Motors Limited",
+   "c": 0.85,
+   "d": 56.9,
+   "p": 413.8
+  },
+  {
+   "s": "DEEPAKNTR",
+   "n": "Deepak Nitrite Limited",
+   "c": 0.82,
+   "d": 54.9,
+   "p": 1633.5
+  },
+  {
+   "s": "VBL",
+   "n": "Varun Beverages Limited",
+   "c": 0.75,
+   "d": 51.1,
+   "p": 416.8
   },
   {
    "s": "TATACONSUM",
    "n": "TATA CONSUMER PRODUCTS LIMITED",
-   "c": 0.04,
-   "d": 66.1,
-   "p": 1144.4
+   "c": 0.74,
+   "d": 56.3,
+   "p": 1152.9
   },
   {
-   "s": "MAZDOCK",
-   "n": "Mazagon Dock Shipbuilders Limited",
-   "c": 0.03,
-   "d": 28.3,
-   "p": 1902.8
+   "s": "LT",
+   "n": "Larsen & Toubro Limited",
+   "c": 0.68,
+   "d": 55.8,
+   "p": 4290.0
   },
   {
-   "s": "NTPC",
-   "n": "NTPC Limited",
-   "c": 0.0,
-   "d": 60.4,
-   "p": 319.0
+   "s": "HDFCBANK",
+   "n": "HDFC Bank Limited",
+   "c": 0.55,
+   "d": 59.2,
+   "p": 879.0
   },
   {
-   "s": "COFORGE",
-   "n": "Coforge Limited",
-   "c": 0.0,
-   "d": 43.7,
-   "p": 2286.5
+   "s": "ZENTEC",
+   "n": "Zen Technologies Limited",
+   "c": 0.42,
+   "d": 25.6,
+   "p": 1859.4
+  },
+  {
+   "s": "GAIL",
+   "n": "GAIL (India) Limited",
+   "c": 0.33,
+   "d": 51.3,
+   "p": 187.26
+  },
+  {
+   "s": "HFCL",
+   "n": "HFCL Limited",
+   "c": 0.25,
+   "d": 51.2,
+   "p": 183.6
+  },
+  {
+   "s": "ITCHOTELS",
+   "n": "ITC Hotels Limited",
+   "c": 0.18,
+   "d": 50.9,
+   "p": 201.54
+  },
+  {
+   "s": "PATANJALI",
+   "n": "Patanjali Foods Limited",
+   "c": 0.15,
+   "d": 16.0,
+   "p": 330.0
   },
   {
    "s": "MOREPENLAB",
@@ -234,354 +164,456 @@
    "p": 0.0
   },
   {
-   "s": "JIOFIN",
-   "n": "Jio Financial Services Limited",
-   "c": -0.02,
-   "d": 46.4,
-   "p": 212.45
-  },
-  {
-   "s": "HDFCBANK",
-   "n": "HDFC Bank Limited",
-   "c": -0.09,
-   "d": 43.1,
-   "p": 874.2
-  },
-  {
-   "s": "BDL",
-   "n": "Bharat Dynamics Limited",
-   "c": -0.22,
-   "d": 32.4,
-   "p": 1142.0
-  },
-  {
-   "s": "MOSCHIP",
-   "n": "Moschip Technologies Limited",
-   "c": -0.28,
-   "d": 33.7,
-   "p": 160.49
-  },
-  {
-   "s": "EMCURE",
-   "n": "Emcure Pharmaceuticals Limited",
-   "c": -0.39,
-   "d": 49.9,
-   "p": 2222.3
-  },
-  {
-   "s": "TMPV",
-   "n": "Tata Motors Passenger Vehicles Limited",
-   "c": -0.46,
-   "d": 42.3,
-   "p": 261.6
-  },
-  {
    "s": "ITC",
    "n": "ITC Limited",
-   "c": -0.5,
-   "d": 54.5,
-   "p": 299.1
+   "c": -0.13,
+   "d": 49.1,
+   "p": 298.7
   },
   {
-   "s": "PIDILITIND",
-   "n": "Pidilite Industries Limited",
-   "c": -0.53,
-   "d": 70.0,
-   "p": 1636.0
+   "s": "NTPC",
+   "n": "NTPC Limited",
+   "c": -0.13,
+   "d": 51.7,
+   "p": 318.6
   },
   {
-   "s": "CDSL",
-   "n": "Central Depository Services (India) Limi",
-   "c": -0.62,
-   "d": 28.5,
-   "p": 1418.0
-  },
-  {
-   "s": "TMCV",
-   "n": "Tata Motors Limited",
-   "c": -0.65,
-   "d": 59.5,
-   "p": 410.3
-  },
-  {
-   "s": "SBIN",
-   "n": "State Bank of India",
-   "c": -0.68,
-   "d": 52.2,
-   "p": 1119.4
-  },
-  {
-   "s": "COALINDIA",
-   "n": "Coal India Limited",
-   "c": -0.72,
-   "d": 54.9,
-   "p": 384.95
-  },
-  {
-   "s": "BHARTIHEXA",
-   "n": "Bharti Hexacom Limited",
-   "c": -0.73,
-   "d": 63.0,
-   "p": 1492.4
-  },
-  {
-   "s": "BAJFINANCE",
-   "n": "Bajaj Finance Limited",
-   "c": -0.8,
-   "d": 64.5,
-   "p": 1094.7
-  },
-  {
-   "s": "ITCHOTELS",
-   "n": "ITC Hotels Limited",
-   "c": -0.82,
-   "d": 59.8,
-   "p": 201.17
-  },
-  {
-   "s": "BAJAJHFL",
-   "n": "Bajaj Housing Finance Limited",
-   "c": -0.84,
-   "d": 58.7,
-   "p": 76.68
+   "s": "NYKAA",
+   "n": "FSN E-Commerce Ventures Limited",
+   "c": -0.19,
+   "d": 53.1,
+   "p": 376.1
   },
   {
    "s": "TATATECH",
    "n": "Tata Technologies Limited",
-   "c": -0.94,
-   "d": 41.1,
-   "p": 697.35
+   "c": -0.25,
+   "d": 47.1,
+   "p": 695.6
   },
   {
-   "s": "RELIANCE",
-   "n": "Reliance Industries Limited",
-   "c": -0.99,
-   "d": 28.9,
-   "p": 1271.0
+   "s": "ETERNAL",
+   "n": "ETERNAL LIMITED",
+   "c": -0.4,
+   "d": 47.8,
+   "p": 406.95
   },
   {
-   "s": "ICICIAMC",
-   "n": "ICICI Prudential Asset Management Compan",
-   "c": -1.19,
-   "d": 53.4,
-   "p": 2879.0
+   "s": "PIDILITIND",
+   "n": "Pidilite Industries Limited",
+   "c": -0.48,
+   "d": 64.5,
+   "p": 1628.1
   },
   {
-   "s": "TRITURBINE",
-   "n": "Triveni Turbine Limited",
-   "c": -1.19,
-   "d": 49.4,
-   "p": 464.65
+   "s": "SBILIFE",
+   "n": "SBI Life Insurance Company Limited",
+   "c": -0.49,
+   "d": 47.7,
+   "p": 1804.1
   },
   {
    "s": "BSE",
    "n": "BSE Limited",
-   "c": -1.43,
-   "d": 38.7,
-   "p": 4060.0
+   "c": -0.54,
+   "d": 30.9,
+   "p": 4038.0
   },
   {
-   "s": "IDFCFIRSTB",
-   "n": "IDFC First Bank Limited",
-   "c": -1.49,
-   "d": 47.1,
-   "p": 82.2
-  },
-  {
-   "s": "CAMS",
-   "n": "Computer Age Management Services Limited",
-   "c": -1.59,
-   "d": 45.9,
-   "p": 750.3
-  },
-  {
-   "s": "VBL",
-   "n": "Varun Beverages Limited",
-   "c": -1.86,
-   "d": 47.7,
-   "p": 413.7
+   "s": "BDL",
+   "n": "Bharat Dynamics Limited",
+   "c": -0.6,
+   "d": 27.3,
+   "p": 1135.2
   },
   {
    "s": "MARKSANS",
    "n": "Marksans Pharma Limited",
-   "c": -1.96,
-   "d": 40.9,
-   "p": 282.55
+   "c": -0.62,
+   "d": 41.6,
+   "p": 280.8
   },
   {
-   "s": "IREDA",
-   "n": "Indian Renewable Energy Development Agen",
-   "c": -2.0,
-   "d": 30.6,
-   "p": 118.87
+   "s": "COALINDIA",
+   "n": "Coal India Limited",
+   "c": -0.71,
+   "d": 62.0,
+   "p": 382.2
   },
   {
-   "s": "INDIASHLTR",
-   "n": "India Shelter Finance Corporation Limite",
-   "c": -2.08,
-   "d": 40.2,
-   "p": 585.6
+   "s": "IRCTC",
+   "n": "Indian Railway Catering And Tourism Corp",
+   "c": -0.71,
+   "d": 65.6,
+   "p": 438.9
   },
   {
-   "s": "INFY",
-   "n": "Infosys Limited",
-   "c": -2.11,
-   "d": 48.6,
-   "p": 1164.1
+   "s": "DIXON",
+   "n": "Dixon Technologies (India) Limited",
+   "c": -0.78,
+   "d": 33.2,
+   "p": 12507.0
   },
   {
-   "s": "ABDL",
-   "n": "Allied Blenders and Distillers Limited",
-   "c": -2.18,
-   "d": 54.3,
-   "p": 798.4
+   "s": "BEL",
+   "n": "Bharat Electronics Limited",
+   "c": -0.87,
+   "d": 59.2,
+   "p": 423.2
   },
   {
-   "s": "IDEAFORGE",
-   "n": "Ideaforge Technology Limited",
-   "c": -2.53,
-   "d": 35.8,
-   "p": 829.05
+   "s": "JIOFIN",
+   "n": "Jio Financial Services Limited",
+   "c": -0.89,
+   "d": 49.6,
+   "p": 210.55
   },
   {
-   "s": "AARTIPHARM",
-   "n": "Aarti Pharmalabs Limited",
-   "c": -2.71,
-   "d": 45.3,
-   "p": 1186.3
+   "s": "TITAN",
+   "n": "Titan Company Limited",
+   "c": -1.06,
+   "d": 54.8,
+   "p": 4734.0
+  },
+  {
+   "s": "ICICIAMC",
+   "n": "ICICI Prudential Asset Management Compan",
+   "c": -1.09,
+   "d": 66.7,
+   "p": 2847.7
+  },
+  {
+   "s": "CDSL",
+   "n": "Central Depository Services (India) Limi",
+   "c": -1.18,
+   "d": 40.7,
+   "p": 1401.2
+  },
+  {
+   "s": "COFORGE",
+   "n": "Coforge Limited",
+   "c": -1.25,
+   "d": 56.4,
+   "p": 2258.0
+  },
+  {
+   "s": "CAMS",
+   "n": "Computer Age Management Services Limited",
+   "c": -1.31,
+   "d": 51.6,
+   "p": 740.5
+  },
+  {
+   "s": "MOSCHIP",
+   "n": "Moschip Technologies Limited",
+   "c": -1.35,
+   "d": 46.5,
+   "p": 158.33
+  },
+  {
+   "s": "TECHM",
+   "n": "Tech Mahindra Limited",
+   "c": -1.39,
+   "d": 43.4,
+   "p": 945.0
+  },
+  {
+   "s": "ANTHEM",
+   "n": "Anthem Biosciences Limited",
+   "c": -1.39,
+   "d": 48.3,
+   "p": 1022.3
+  },
+  {
+   "s": "PNB",
+   "n": "Punjab National Bank",
+   "c": -1.41,
+   "d": 48.1,
+   "p": 143.1
+  },
+  {
+   "s": "BAJFINANCE",
+   "n": "Bajaj Finance Limited",
+   "c": -1.42,
+   "d": 63.5,
+   "p": 1079.2
+  },
+  {
+   "s": "MAZDOCK",
+   "n": "Mazagon Dock Shipbuilders Limited",
+   "c": -1.52,
+   "d": 31.0,
+   "p": 1873.8
+  },
+  {
+   "s": "TRENT",
+   "n": "Trent Limited",
+   "c": -1.53,
+   "d": 57.3,
+   "p": 3155.3
   },
   {
    "s": "HINDCOPPER",
    "n": "Hindustan Copper Limited",
-   "c": -2.77,
+   "c": -1.56,
+   "d": 48.2,
+   "p": 376.15
+  },
+  {
+   "s": "TMPV",
+   "n": "Tata Motors Passenger Vehicles Limited",
+   "c": -1.59,
+   "d": 42.5,
+   "p": 257.45
+  },
+  {
+   "s": "AARTIIND",
+   "n": "Aarti Industries Limited",
+   "c": -1.59,
+   "d": 54.0,
+   "p": 437.15
+  },
+  {
+   "s": "IREDA",
+   "n": "Indian Renewable Energy Development Agen",
+   "c": -1.69,
+   "d": 37.4,
+   "p": 116.86
+  },
+  {
+   "s": "INDIASHLTR",
+   "n": "India Shelter Finance Corporation Limite",
+   "c": -1.74,
+   "d": 54.6,
+   "p": 575.4
+  },
+  {
+   "s": "ROUTE",
+   "n": "ROUTE MOBILE LIMITED",
+   "c": -1.89,
+   "d": 41.9,
+   "p": 436.25
+  },
+  {
+   "s": "EMCURE",
+   "n": "Emcure Pharmaceuticals Limited",
+   "c": -1.98,
+   "d": 62.8,
+   "p": 2178.2
+  },
+  {
+   "s": "IOC",
+   "n": "Indian Oil Corporation Limited",
+   "c": -2.13,
+   "d": 59.5,
+   "p": 142.94
+  },
+  {
+   "s": "SHAKTIPUMP",
+   "n": "Shakti Pumps (India) Limited",
+   "c": -2.13,
+   "d": 45.9,
+   "p": 347.35
+  },
+  {
+   "s": "HDBFS",
+   "n": "HDB Financial Services Limited",
+   "c": -2.19,
+   "d": 45.9,
+   "p": 516.6
+  },
+  {
+   "s": "IDFCFIRSTB",
+   "n": "IDFC First Bank Limited",
+   "c": -2.25,
+   "d": 38.5,
+   "p": 80.35
+  },
+  {
+   "s": "RELIANCE",
+   "n": "Reliance Industries Limited",
+   "c": -2.44,
+   "d": 56.7,
+   "p": 1240.0
+  },
+  {
+   "s": "IDEA",
+   "n": "Vodafone Idea Limited",
+   "c": -2.52,
+   "d": 30.7,
+   "p": 11.21
+  },
+  {
+   "s": "TCS",
+   "n": "Tata Consultancy Services Limited",
+   "c": -2.58,
    "d": 55.1,
-   "p": 382.1
+   "p": 2562.1
   },
   {
-   "s": "ZENTEC",
-   "n": "Zen Technologies Limited",
-   "c": -3.29,
-   "d": 41.4,
-   "p": 1851.6
-  },
-  {
-   "s": "PARAS",
-   "n": "Paras Defence and Space Technologies Lim",
-   "c": -3.37,
-   "d": 32.5,
-   "p": 1442.8
+   "s": "INFY",
+   "n": "Infosys Limited",
+   "c": -3.12,
+   "d": 49.8,
+   "p": 1127.8
   },
   {
    "s": "BUILDPRO",
    "n": "Shankara Buildpro Limited",
-   "c": -3.83,
-   "d": 39.3,
-   "p": 154.47
+   "c": -3.63,
+   "d": 54.5,
+   "p": 148.86
   },
   {
-   "s": "PATANJALI",
-   "n": "Patanjali Foods Limited",
-   "c": -6.91,
-   "d": 15.4,
-   "p": 329.5
+   "s": "AARTIPHARM",
+   "n": "Aarti Pharmalabs Limited",
+   "c": -3.97,
+   "d": 46.2,
+   "p": 1139.2
   },
   {
-   "s": "GAIL",
-   "n": "GAIL (India) Limited",
-   "c": -7.08,
-   "d": 39.5,
-   "p": 186.65
+   "s": "IGIL",
+   "n": "International Gemological Institute Limi",
+   "c": -4.02,
+   "d": 39.4,
+   "p": 448.85
+  },
+  {
+   "s": "SBIN",
+   "n": "State Bank of India",
+   "c": -4.06,
+   "d": 61.2,
+   "p": 1074.0
+  },
+  {
+   "s": "IOLCP",
+   "n": "IOL Chemicals and Pharmaceuticals Limite",
+   "c": -4.44,
+   "d": 42.5,
+   "p": 163.52
   }
  ],
  "watch": [
   {
+   "s": "KIRLPNU",
+   "n": "Kirloskar Pneumatic Company Limited",
+   "c": 1.12,
+   "d": 48.7,
+   "p": 684.45
+  },
+  {
    "s": "NEPHROPLUS",
    "n": "Nephrocare Health Services Limited",
-   "c": 1.16,
-   "d": 58.5,
-   "p": 677.8
+   "c": 0.53,
+   "d": 51.4,
+   "p": 681.4
   },
   {
    "s": "THERMAX",
    "n": "Thermax Limited",
-   "c": 0.9,
-   "d": 53.7,
-   "p": 2701.6
-  },
-  {
-   "s": "NETWEB",
-   "n": "Netweb Technologies India Limited",
-   "c": 0.52,
-   "d": 30.7,
-   "p": 4410.7
+   "c": -0.53,
+   "d": 53.1,
+   "p": 2687.2
   },
   {
    "s": "UNIPARTS",
    "n": "Uniparts India Limited",
-   "c": 0.21,
-   "d": 64.2,
-   "p": 684.55
+   "c": -0.64,
+   "d": 57.2,
+   "p": 680.15
+  },
+  {
+   "s": "NETWEB",
+   "n": "Netweb Technologies India Limited",
+   "c": -0.91,
+   "d": 27.8,
+   "p": 4370.7
   },
   {
    "s": "KRBL",
    "n": "KRBL Limited",
-   "c": 0.1,
-   "d": 29.9,
-   "p": 384.55
-  },
-  {
-   "s": "KIRLPNU",
-   "n": "Kirloskar Pneumatic Company Limited",
-   "c": -0.51,
-   "d": 42.6,
-   "p": 676.9
-  },
-  {
-   "s": "FIEMIND",
-   "n": "Fiem Industries Limited",
-   "c": -0.89,
-   "d": 46.8,
-   "p": 2085.6
+   "c": -1.08,
+   "d": 46.1,
+   "p": 380.4
   },
   {
    "s": "ANANTRAJ",
    "n": "Anant Raj Limited",
-   "c": -1.8,
-   "d": 37.4,
-   "p": 422.1
+   "c": -1.59,
+   "d": 46.1,
+   "p": 415.4
+  },
+  {
+   "s": "FIEMIND",
+   "n": "Fiem Industries Limited",
+   "c": -2.28,
+   "d": 49.5,
+   "p": 2038.0
   },
   {
    "s": "HSCL",
    "n": "Himadri Speciality Chemical Limited",
-   "c": -1.93,
-   "d": 40.0,
-   "p": 588.95
+   "c": -2.95,
+   "d": 49.0,
+   "p": 571.55
   }
  ],
  "perf": {
   "n": 76,
-  "day": -0.19,
-  "overall": 26.34
+  "day": -0.61,
+  "overall": 25.31
  },
  "wperf": {
   "n": 9,
-  "day": -0.25
+  "day": -0.93
  },
  "mf": [
   {
    "who": "KB",
-   "overall": 58.84,
-   "day": -0.08,
+   "overall": 57.82,
+   "day": -0.64,
    "funds": 10
   },
   {
    "who": "PT",
-   "overall": 34.25,
-   "day": -0.03,
+   "overall": 33.34,
+   "day": -0.68,
    "funds": 8
   }
  ],
  "digests": [
+  {
+   "s": "PATANJALI",
+   "n": "Patanjali Foods Limited",
+   "cat": "Buyback",
+   "when": "2026-12-16 21:13",
+   "sent": "positive",
+   "txt": "### 1. Single Most Important Fact\nThe Board of Directors approved an **open-market share buyback** of up to **\u20b9965 Crore** at a maximum price of **\u20b9400 per equity share**, representing up to **2,41,25,000 equity shares (2.22% of total paid-up equity capital)**, with promoters and the promoter group excluded from participation.\n\n---\n\n### 2. Key Numbers Exactly as Stated\n*No P&L figures (Revenue, EBITDA, PAT) are reported in this filing.*\n\n* **Maximum Buyback Size:** Up to \u20b99,65,00,00,000 (\u20b9965 Crore) (excluding transaction costs, taxes, and advisory fees).\n* **Maximum Buyback Price:** Up to \u20b9400 per Equity Share (face value of \u20b92 each).\n* **Indicative Maximum Buyback Shares:** 2,41,25,000 shares (2.22% of existing paid-up equity capital as of Dec 15, 2026).\n* **Minimum Buyback Size (75% mandate):** At least \u20b9723,75,00,000 (\u20b9723.75 Crore), corresponding to an indicative minimum of 1,80,93,750 shares at the maximum price.\n* **Early Deployment Requirement (40% mandate):** At least \u20b9386,00,00,000 (\u20b9386 Crore) to be deployed within the first half of 66 working days from opening.\n* **Cap Limits:** Represents 9.98% of standalone and 9.98% of consolidated fully paid-up equity share capital and free reserves (as of March 31, 2026), staying within the 10% Board-approval limit.\n* **Promoter Holding Impact:** \n  * *Pre-Buyback:* 74,25,84,690 shares (68.25%)\n  * *Post-Buyback (assuming full uptake at max price):* 74,25,84,690 shares (69.79%)\n  * *Total Share Base:* Decreases from 1,08,81,08,595 shares to 1,06,39,83,595 shares.\n\n---\n\n### 3. Management Guidance & Forward Statements\n* The public announcement detailing timelines, process, and opening dates will be released within **2 working days** from the Board resolution date.\n* The company stated that actual shares bought back may exceed 2,41,25,000 if executed at prices below \u20b9400, but total deployment will remain capped at \u20b9965 Crore and will not exceed 25% of existing paid-up capital.\n\n---\n\n### 4. What a Shareholder Should Watch or Act On\n* **Route of Buyback:** This is an **open-market purchase via stock exchanges (BSE/NSE)**, meaning there is **no tender offer process**. Shareholders looking to participate must sell on the exchange during the trading window.\n* **Timeline Announcement:** Watch for the Public Announcement within 2 working days for the official launch date and trading window schedule.\n* **Market Price vs. Cap:** Monitor if the prevailing market price trades near or below the \u20b9400 ceiling, as buyback purchases will occur below or up to this price.\n\n---\n\n### 5. Net Read\n**Positive** \u2014 A committed cash return of at least \u20b9723.75 Cr (and up to \u20b9965 Cr) providing market demand/price support, alongside promoter non-participation which reduces share count and increases EPS/promoter stake to 69.79%."
+  },
+  {
+   "s": "PNB",
+   "n": "Punjab National Bank",
+   "cat": "Action(s) taken or orders passed",
+   "when": "2026-12-16 19:37",
+   "sent": "negative",
+   "txt": "### 1. Most Important Fact\nThe Securities and Exchange Board of India (SEBI - Investigations Department) has issued an **administrative warning letter** (dated 15.12.2026, received 16.12.2026) to the Bank's erstwhile Chief Financial Officer and designated Compliance Officer (PIT) regarding:\n* Violation of Regulation 9(3) read with 2(1)(c) of Prohibition of Insider Trading (PIT) Regulations.\n* Violation of PIT Regulations (contra-trade) by six designated persons of the Bank.\n\n---\n\n### 2. Key Numbers\n* No financial metrics, contract values, or monetary penalties are reported in the document.\n* Impact: Stated as **\"no material impact on financials, operations, or other activities of the Bank.\"**\n\n---\n\n### 3. Management Guidance / Forward Statements\n* *\"The Bank will take necessary steps to address the concern mentioned in the SEBI letter.\"*\n* The Bank noted that *\"SEBI\u2019s letter is only cautionary in nature.\"*\n\n---\n\n### 4. What a Shareholder Should Watch or Act On\n* **No immediate action required.**\n* Watch for any subsequent formal adjudication or penalty proceedings by SEBI, although this matter currently stands closed as a cautionary/administrative warning.\n\n---\n\n### 5. One-Line Net Read\n**Neutral to slightly negative:** The warning highlights internal compliance and PIT/contra-trading lapses, but carries zero financial penalty and no material operational impact."
+  },
+  {
+   "s": "HFCL",
+   "n": "HFCL Limited",
+   "cat": "Updates",
+   "when": "2026-12-16 18:08",
+   "sent": "positive",
+   "txt": "**1. Single Most Important Fact**\nPromoter group entity **MNV Alliances Private Limited** acquired **14,75,000 equity shares (0.10% voting capital)** of HFCL Limited via the **open market** on December 16, 2026.\n\n---\n\n**2. Key Numbers Exactly as Stated**\n*Financial results (Revenue, EBITDA, PAT) are not part of this disclosure.*\n\n* **Shares Acquired:** 14,75,000 equity shares (0.10% of total voting capital; 0.09% on a diluted basis).\n* **Mode of Acquisition:** Open Market.\n* **Date of Acquisition:** December 16, 2026.\n* **Holding of Acquirer (MNV Alliances Pvt Ltd):**\n  * *Before acquisition:* 30,00,000 shares (0.20% voting capital; 0.18% diluted).\n  * *After acquisition:* 44,75,000 shares (0.29% voting capital; 0.28% diluted).\n* **Total Promoter & PAC Holding:**\n  * *Before acquisition:* 43,60,44,594 shares (28.49% voting capital; 27.15% diluted).\n  * *After acquisition:* 43,75,19,594 shares (28.58% voting capital; 27.25% diluted).\n* **Target Company Share Capital:**\n  * *Total Voting Capital:* 153,06,02,463 shares of Re. 1/- each (aggregating to Rs. 153,06,02,463).\n  * *Total Diluted Capital:* 1,60,56,02,463 shares (includes 7,50,00,000 outstanding convertible warrants held by promoter/promoter group).\n* **Promoter Encumbrances:** Out of 43,75,19,594 shares held by promoter & PAC:\n  * Pledged: 3,61,76,500 shares.\n  * Non-Disposal Undertaking (NDU): 24,15,48,750 shares.\n  * Total Encumbered: 27,77,25,250 shares (promoters retain voting rights).\n\n---\n\n**3. Management Guidance / Outlook**\n* None included in this statutory acquisition filing.\n\n---\n\n**4. What a Shareholder Should Watch or Act On**\n* **Watch:** Continued open-market accumulation by promoter group entities. \n* **Watch:** High existing promoter encumbrance (63.48% of total promoter holding is pledged or under NDU: 27,77,25,250 out of 43,75,19,594 shares).\n* **Action:** No corporate action required by public shareholders.\n\n---\n\n**5. One-Line Net Read**\n**Mildly Positive:** Promoter group creeping acquisition via open market signals insider confidence, though the transaction size is small (0.10%)."
+  },
+  {
+   "s": "BAJFINANCE",
+   "n": "Bajaj Finance Limited",
+   "cat": "Allotment of Securities",
+   "when": "2026-12-16 13:41",
+   "sent": "neutral",
+   "txt": "**1. Most Important Fact**\nBajaj Finance has allotted 1,81,500 Secured Redeemable Non-Convertible Debentures (NCDs) with a face value of Rs. 1 Lakh each, raising an aggregate of Rs. 1,823.84 crore (including discount and accrued interest) on a private placement basis across two reissued series.\n\n---\n\n**2. Key Numbers Exactly as Stated**\n* **Total Allotment:** 1,81,500 NCDs aggregating to Rs. 1,823.84 crore.\n* **Face Value:** Rs. 1 Lakh per NCD.\n* **Tranche 1 (ISIN: REISSUE - INE296A07UI4):**\n  * Issue size: 85,300 NCDs aggregating to Rs. 853.50 crore.\n  * Coupon: 8.70% p.a. (payable annually & on maturity; first coupon was paid 7 December 2026).\n  * Tenure / Maturity: 1,087 residual days; matures 07 December 2029.\n* **Tranche 2 (ISIN: REISSUE - INE296A07UH6):**\n  * Issue size: 96,200 NCDs aggregating to Rs. 970.34 crore.\n  * Coupon: 8.70% p.a. (payable annually & on maturity).\n  * Tenure / Maturity: 1,779 residual days; matures 30 October 2031.\n* **Security Cover:** First pari-passu charge on book debts/loan receivables of not less than 1.00 time the aggregate outstanding value.\n* *(Note: Operational financial results like revenue, EBITDA, or PAT are not part of this issuance filing.)*\n\n---\n\n**3. Management Guidance / Outlook**\n* None stated in the document.\n\n---\n\n**4. What a Shareholder Should Watch or Act On**\n* **No action required.** This is routine debt borrowing to fund ongoing lending operations and manage the liability profile.\n\n---\n\n**5. One-Line Net Read**\n* **Neutral**: Standard course-of-business secured debt issuance with no dilution to equity holders."
+  },
   {
    "s": "NYKAA",
    "n": "FSN E-Commerce Ventures Limited",
@@ -631,274 +663,257 @@
    "txt": "**1. Most Important Fact**\nThe Board of Directors of HDFC Bank has approved the appointment of three new Independent Directors for terms of 4 years each (subject to shareholder approval), in view of the upcoming tenure completions of Independent Directors Sandeep Parekh (January 18, 2027) and M. D. Ranganath (January 30, 2027):\n* **Mr. Bharat Anand** (Corporate/M&A lawyer): Additional (Independent) Director effective December 16, 2026.\n* **Mrs. Anshula Kant** (former MD & CFO of World Bank Group, ex-MD & CFO of SBI): Additional (Independent) Director effective January 1, 2027.\n* **Mr. Shanti Lal Jain** (former MD & CEO of Indian Bank): Independent Director effective March 20, 2027.\n\n---\n\n**2. Key Numbers Exactly as Stated**\n* No financial metrics (revenue, EBITDA, PAT) are reported in this governance filing.\n* **Tenure of appointments:** 4 (four) years each, not liable to retire by rotation.\n* **Experience stated:**\n  * Bharat Anand: Over 2 decades of corporate/M&A legal experience.\n  * Anshula Kant: Over 4 decades in banking/finance (35 years at SBI; retired from World Bank Group on November 30, 2026).\n  * Shanti Lal Jain: Over 39 years in banking/regulatory sectors (including 25 years at Allahabad Bank).\n* **Board meeting duration:** Commenced at 9:30 a.m. and concluded at 5:15 p.m. on December 15, 2026.\n\n---\n\n**3. Management Guidance / Forward-Looking Statements**\n* None. The filing only outlines planned effective dates for the directorships and notes that all appointments are subject to shareholder approval.\n\n---\n\n**4. What a Shareholder Should Watch or Act On**\n* **Shareholder Approval:** Shareholders will be asked to vote on/approve the appointments of Mr. Bharat Anand, Mrs. Anshula Kant, and Mr. Shanti Lal Jain.\n* **Board Transition:** Watch the smooth transition as existing independent directors (Mr. Sandeep Parekh and Mr. M. D. Ranganath) conclude their tenures in January 2027.\n\n---\n\n**5. One-Line Net Read**\n**Neutral to mildly positive:** Orderly governance succession planning, bringing senior legal expertise and top-tier banking leadership (ex-World Bank/SBI and ex-Indian Bank) onto the Board."
   },
   {
-   "s": "TITAN",
-   "n": "Titan Company Limited",
-   "cat": "Allotment of Securities",
-   "when": "2026-12-14 20:08",
-   "sent": "neutral",
-   "txt": "**1. Single Most Important Fact**\nTitan Company Limited's Debenture Committee approved the allotment of 2,27,500 unsecured, redeemable, non-convertible debentures (NCDs) aggregating to \u20b92,275 crore across three series on a private placement basis.\n\n---\n\n**2. Key Numbers Exactly as Stated**\n* **Total Issue Size:** \u20b92,275,00,00,000 (\u20b92,275 crore)\n* **Total NCDs Allotted:** 2,27,500 debentures\n* **Face Value:** \u20b91,00,000 per debenture\n* **Tranche Breakdown:**\n  * **Series 1:** \u20b91,000 crore | **Tenure:** 24 months | **Coupon Rate:** 8.23% p.a.\n  * **Series 2:** \u20b9650 crore | **Tenure:** 24 months | **Coupon Rate:** 8.33% p.a.\n  * **Series 3:** \u20b9625 crore | **Tenure:** 36 months | **Coupon Rate:** 8.25% p.a.\n* **Listing:** National Stock Exchange of India Limited (NSE)\n*(Note: Revenue, EBITDA, PAT, and YoY/QoQ deltas are not applicable/not stated in this filing).*\n\n---\n\n**3. Management Guidance, Outlook, or Forward Statements**\n* None provided in the document.\n\n---\n\n**4. What a Shareholder Should Watch or Act On**\n* **No immediate action required.**\n* Monitor upcoming quarterly disclosures for the specific end-use of proceeds (working capital/expansion vs. debt refinancing) and the resulting impact of ~\u20b9188 crore in annual interest expense on finance costs.\n\n---\n\n**5. One-Line Net Read**\n* **Neutral**: Routine corporate debt issuance securing medium-term (2\u20133 year) liquidity at market-standard coupon rates (8.23%\u20138.33%)."
-  },
-  {
-   "s": "HDFCBANK",
-   "n": "HDFC Bank Limited",
-   "cat": "Change in Management",
-   "when": "2026-12-14 20:06",
-   "sent": "neutral",
-   "txt": "**1. Single Most Important Fact**\nPursuant to the planned superannuation of Mr. Gourab Roy on December 31, 2026, HDFC Bank has appointed internal veteran Mr. N. Srinivasan (currently Group Head \u2013 Lending Operations & Transaction Banking Operations) as the new Group Head \u2013 Operations, ATM and Administration, effective January 1, 2027.\n\n**2. Key Numbers**\n* None disclosed in the filing (routine senior management transition announcement).\n\n**3. Guidance / Outlook / Forward Statements**\n* None stated.\n\n**4. What a Shareholder Should Watch or Act On**\n* No immediate action required; monitor for a smooth handover and continuity in operations, ATM, and administration under Mr. Srinivasan starting January 1, 2027.\n\n**5. One-Line Net Read**\n* **Neutral**: Routine, planned internal succession for a key operational role with no disruption or material impact on financial performance."
-  },
-  {
-   "s": "LT",
-   "n": "Larsen & Toubro Limited",
-   "cat": "Credit Rating- New",
-   "when": "2026-12-14 13:29",
-   "sent": "neutral",
-   "txt": "**1. Single Most Important Fact**\nCFC Finlease Private Limited (a SEBI-registered Category II ESG Rating Provider) assigned Larsen & Toubro Limited an unengaged/unsolicited Environmental, Social and Governance (ESG) rating of **\"69\"**, Grade **\"B\"**, under the **\"Good\"** category.\n\n**2. Key Numbers Exactly as Stated**\n* **ESG Rating Score:** 69\n* **Grade:** \"B\"\n* **Category:** \"Good\"\n* *(Note: No financial figures such as revenue, EBITDA, margin, PAT, or order values are included in this filing.)*\n\n**3. Management Guidance / Outlook**\n* None provided. The company explicitly noted that it *has not engaged* CFC Finlease Private Limited for this rating and disclosed it solely based on information received on December 14, 2026.\n\n**4. What a Shareholder Should Watch or Act On**\n* No immediate shareholder action required; this is a routine regulatory disclosure of an unsolicited third-party ESG rating. \n\n**5. One-Line Net Read**\n* **Neutral**: Routine disclosure of a non-commissioned \"Good\" ESG rating with no direct operational or financial impact."
+   "s": "HFCL",
+   "n": "HFCL Limited",
+   "cat": "Updates",
+   "when": "2026-12-15 10:43",
+   "sent": "positive",
+   "txt": "**1. Single Most Important Fact**\nPromoter group entity **MNV Alliances Private Limited** purchased **15,00,000 equity shares (0.10% of share capital)** of HFCL Limited via the open market on December 14, 2026.\n\n---\n\n**2. Key Numbers Exactly as Stated**\n* **Shares Acquired:** 15,00,000 equity shares (0.10% of total voting capital; 0.09% of diluted capital).\n* **Mode of Acquisition:** Open Market.\n* **Pre-Acquisition Promoter & PAC Holding:** 43,30,44,594 shares (28.29% total; 26.97% diluted).\n* **Post-Acquisition Promoter & PAC Holding:** 43,45,44,594 shares (28.39% total; 27.06% diluted).\n* **Target Company Total Equity Capital:** 153,06,02,463 equity shares of Re. 1/- each (aggregating to Rs. 153,06,02,463).\n* **Target Company Diluted Equity Capital:** 1,60,56,02,463 equity shares of Re. 1/- each (includes 7,50,00,000 outstanding convertible warrants).\n* **Promoter Encumbrance Status:** Out of 43,45,44,594 shares held by promoters/PACs:\n  * **Pledged:** 90,00,500 shares\n  * **Non-Disposal Undertaking (NDU):** 24,15,48,750 shares\n  * **Total Encumbered:** 25,05,49,250 shares (voting rights remain with promoters).\n\n---\n\n**3. Management Guidance / Outlook**\n* None included in this disclosure filing.\n\n---\n\n**4. What a Shareholder Should Watch or Act on**\n* **Promoter Buying:** Ongoing open-market accumulation by promoter group entities.\n* **Promoter Encumbrances:** A significant portion of promoter holdings (25,05,49,250 shares out of 43,45,44,594 shares, or ~57.7% of total promoter holdings) remains encumbered (mostly via Non-Disposal Undertakings).\n* **Dilution:** Watch for the eventual conversion of the 7,50,00,000 outstanding warrants into equity shares.\n\n---\n\n**5. One-Line Net Read**\n**Mildly Positive**: Open-market share purchases by the promoter group signal insider confidence, though the transaction size is modest (0.10%)."
   }
  ],
  "movers": {
   "gainers": [
    {
+    "s": "INA",
+    "n": "Insolation Energy Limited",
+    "c": 19.99,
+    "d": 6.7,
+    "p": 87.86
+   },
+   {
     "s": "GRANDOAK",
     "n": "Grand Oak Canyons Distillery Lim",
     "c": 19.99,
-    "d": 9.9,
-    "p": 34.27
+    "d": 11.7,
+    "p": 41.12
    },
    {
-    "s": "GALAPREC",
-    "n": "Gala Precision Engineering Limit",
-    "c": 16.11,
-    "d": 4.6,
-    "p": 1389.8
+    "s": "JAIBALAJI",
+    "n": "Jai Balaji Industries Limited",
+    "c": 19.99,
+    "d": 4.9,
+    "p": 68.02
    },
    {
-    "s": "RICOAUTO",
-    "n": "Rico Auto Industries Limited",
-    "c": 11.99,
-    "d": 3.3,
-    "p": 98.56
+    "s": "WAKEFIT",
+    "n": "Wakefit Innovations Limited",
+    "c": 17.44,
+    "d": 2.8,
+    "p": 152.67
    },
    {
-    "s": "RAYMONDLSL",
-    "n": "Raymond Lifestyle Limited",
-    "c": 11.72,
-    "d": 11.2,
-    "p": 595.0
+    "s": "ARROWGREEN",
+    "n": "Arrow Greentech Limited",
+    "c": 15.34,
+    "d": 5.0,
+    "p": 770.8
    },
    {
-    "s": "AGIIL",
-    "n": "Agi Infra Limited",
-    "c": 10.76,
-    "d": 23.8,
-    "p": 388.1
+    "s": "BAJAJHCARE",
+    "n": "Bajaj Healthcare Limited",
+    "c": 14.79,
+    "d": 5.9,
+    "p": 475.3
    },
    {
-    "s": "IXIGO",
-    "n": "Le Travenues Technology Limited",
-    "c": 10.28,
-    "d": 25.2,
-    "p": 171.6
+    "s": "HPL",
+    "n": "HPL Electric & Power Limited",
+    "c": 13.54,
+    "d": 3.1,
+    "p": 328.79
    },
    {
-    "s": "APEX",
-    "n": "Apex Frozen Foods Limited",
-    "c": 10.13,
-    "d": 5.7,
-    "p": 373.6
+    "s": "SINDHUTRAD",
+    "n": "Sindhu Trade Links Limited",
+    "c": 11.85,
+    "d": 6.5,
+    "p": 19.45
    },
    {
-    "s": "HLEGLAS",
-    "n": "HLE Glascoat Limited",
-    "c": 9.99,
-    "d": 45.5,
-    "p": 474.95
+    "s": "BPLPHARMA",
+    "n": "Bharat Parenterals Limited",
+    "c": 11.82,
+    "d": 9.6,
+    "p": 2556.1
    },
    {
-    "s": "CAMLINFINE",
-    "n": "Camlin Fine Sciences Limited",
-    "c": 9.63,
-    "d": 12.4,
-    "p": 81.16
-   },
-   {
-    "s": "GOLDIAM",
-    "n": "Goldiam International Limited",
-    "c": 9.09,
-    "d": 6.3,
-    "p": 305.95
+    "s": "TMCINDIA",
+    "n": "TMC Transformers (India) Limited",
+    "c": 10.0,
+    "d": 28.4,
+    "p": 755.8
    }
   ],
   "losers": [
    {
-    "s": "TMCINDIA",
-    "n": "TMC Transformers (India) Limited",
-    "c": -9.17,
-    "d": 35.0,
-    "p": 687.1
+    "s": "VERITASFIN",
+    "n": "Veritas Finance Limited",
+    "c": -10.88,
+    "d": 45.2,
+    "p": 312.8
    },
    {
-    "s": "TRAVELPLUS",
-    "n": "Travelstack Tech Limited",
-    "c": -7.82,
-    "d": 24.1,
-    "p": 147.42
+    "s": "MAHABANK",
+    "n": "Bank of Maharashtra",
+    "c": -9.03,
+    "d": 14.4,
+    "p": 94.85
    },
    {
-    "s": "IVALUE",
-    "n": "Ivalue Infosolutions Limited",
-    "c": -7.64,
-    "d": 25.0,
-    "p": 298.71
+    "s": "SYNGENE",
+    "n": "Syngene International Limited",
+    "c": -8.09,
+    "d": 31.7,
+    "p": 416.9
    },
    {
-    "s": "GAIL",
-    "n": "GAIL (India) Limited",
-    "c": -7.08,
-    "d": 39.5,
-    "p": 186.65
+    "s": "LALITHAA",
+    "n": "Lalithaa Jewellery Mart Limited",
+    "c": -7.89,
+    "d": 54.0,
+    "p": 273.1
    },
    {
-    "s": "SILVERTUC",
-    "n": "Silver Touch Technologies Limite",
-    "c": -7.04,
-    "d": 26.2,
-    "p": 126.82
+    "s": "SALSTEEL",
+    "n": "S.A.L. Steel Limited",
+    "c": -6.96,
+    "d": 45.1,
+    "p": 94.28
    },
    {
-    "s": "PATANJALI",
-    "n": "Patanjali Foods Limited",
+    "s": "IFGLEXPOR",
+    "n": "IFGL Refractories Limited",
     "c": -6.91,
-    "d": 15.4,
-    "p": 329.5
+    "d": 53.2,
+    "p": 162.29
    },
    {
-    "s": "MEDPLUS",
-    "n": "Medplus Health Services Limited",
-    "c": -6.86,
-    "d": 41.2,
-    "p": 627.8
+    "s": "RACLGEAR",
+    "n": "RACL Geartech Limited",
+    "c": -6.65,
+    "d": 49.1,
+    "p": 1767.2
    },
    {
-    "s": "HIRECT",
-    "n": "Hirect Limited",
-    "c": -6.5,
-    "d": 42.8,
-    "p": 698.2
+    "s": "SCI",
+    "n": "Shipping Corporation Of India Li",
+    "c": -6.46,
+    "d": 48.3,
+    "p": 220.53
    },
    {
-    "s": "VINATIORGA",
-    "n": "Vinati Organics Limited",
-    "c": -6.45,
-    "d": 56.2,
-    "p": 1075.4
+    "s": "BANKINDIA",
+    "n": "Bank of India",
+    "c": -6.36,
+    "d": 32.0,
+    "p": 163.3
    },
    {
-    "s": "IGLSPIRITS",
-    "n": "IGL Spirits Limited",
-    "c": -6.08,
-    "d": 55.9,
-    "p": 705.6
+    "s": "UNITEDPOLY",
+    "n": "United Polyfab Gujarat Limited",
+    "c": -5.92,
+    "d": 59.6,
+    "p": 55.02
    }
   ],
   "delivery": [
    {
+    "s": "INDPRUD",
+    "n": "Industrial & Prudential Investme",
+    "c": -1.63,
+    "d": 100.0,
+    "p": 6050.0
+   },
+   {
+    "s": "BENGALASM",
+    "n": "Bengal & Assam Company Limited",
+    "c": 0.12,
+    "d": 96.4,
+    "p": 5628.0
+   },
+   {
+    "s": "ACGL",
+    "n": "Automobile Corporation of Goa Li",
+    "c": -1.13,
+    "d": 96.3,
+    "p": 1652.1
+   },
+   {
+    "s": "NIRLON",
+    "n": "Nirlon Limited",
+    "c": 0.02,
+    "d": 95.9,
+    "p": 641.15
+   },
+   {
+    "s": "MARATHON",
+    "n": "Marathon Nextgen Realty Limited",
+    "c": 0.57,
+    "d": 95.7,
+    "p": 429.8
+   },
+   {
+    "s": "ONIXSOLAR",
+    "n": "Onix Solar Energy Limited",
+    "c": 1.49,
+    "d": 94.9,
+    "p": 302.8
+   },
+   {
+    "s": "DISAQ",
+    "n": "Disa India Limited",
+    "c": -1.34,
+    "d": 94.7,
+    "p": 11077.0
+   },
+   {
     "s": "CONSOFINVT",
     "n": "Consolidated Finvest & Holdings ",
     "c": 0.0,
-    "d": 100.0,
+    "d": 94.1,
     "p": 320.0
    },
    {
-    "s": "INDPRUD",
-    "n": "Industrial & Prudential Investme",
-    "c": 0.15,
-    "d": 100.0,
-    "p": 6150.0
-   },
-   {
-    "s": "CENTURYPLY",
-    "n": "Century Plyboards (India) Limite",
-    "c": -0.14,
-    "d": 96.5,
-    "p": 619.9
-   },
-   {
-    "s": "BANARISUG",
-    "n": "Bannari Amman Sugars Limited",
-    "c": 1.92,
-    "d": 95.1,
-    "p": 3137.2
-   },
-   {
-    "s": "ZSARACOM",
-    "n": "Saraswati Commercial India Limit",
-    "c": 2.35,
-    "d": 93.8,
-    "p": 9217.5
-   },
-   {
-    "s": "AFSL",
-    "n": "Abans Financial Services Limited",
-    "c": 0.03,
-    "d": 93.6,
-    "p": 201.07
-   },
-   {
-    "s": "BNAGROCHEM",
-    "n": "BN Agrochem Limited",
-    "c": 1.97,
-    "d": 93.4,
-    "p": 11.37
-   },
-   {
-    "s": "LCCPROJECT",
-    "n": "LCC Projects Limited",
-    "c": 3.44,
-    "d": 93.1,
-    "p": 121.07
-   },
-   {
-    "s": "RHIM",
-    "n": "RHI MAGNESITA INDIA LIMITED",
-    "c": 0.63,
-    "d": 93.0,
-    "p": 349.1
-   },
-   {
-    "s": "TECHNVISN",
-    "n": "TechNVision Ventures Limited",
-    "c": 2.66,
+    "s": "BLIL",
+    "n": "Balmer Lawrie Investments Limite",
+    "c": -0.47,
     "d": 92.5,
-    "p": 3869.5
+    "p": 64.11
+   },
+   {
+    "s": "SUNCLAY",
+    "n": "Sundaram Clayton Limited",
+    "c": 0.05,
+    "d": 90.7,
+    "p": 951.9
    }
   ]
  },
  "fiidii": [
   {
    "cat": "DII",
-   "date": "15-Dec-2026",
-   "net": "-2475.95",
-   "buy": "11557.6",
-   "sell": "14033.55"
+   "date": "16-Dec-2026",
+   "net": "-426.36",
+   "buy": "16890.94",
+   "sell": "17317.3"
   },
   {
    "cat": "FII/FPI",
-   "date": "15-Dec-2026",
-   "net": "1068.2",
-   "buy": "16772.64",
-   "sell": "15704.44"
+   "date": "16-Dec-2026",
+   "net": "1984.41",
+   "buy": "15165.96",
+   "sell": "13181.55"
   }
  ],
  "pcr": {
   "NIFTY": {
-   "all": 0.887,
-   "all_prev": 0.84,
-   "vol": 0.924,
-   "near": 0.807,
-   "near_exp": "2026-12-15",
-   "near_prev": 0.746,
+   "all": 0.788,
+   "all_prev": 0.887,
+   "vol": 1.057,
+   "near": 0.596,
+   "near_exp": "2026-12-22",
+   "near_prev": 0.84,
    "series": [
-    1.072,
     1.308,
     1.419,
     1.398,
@@ -927,18 +942,18 @@
     0.774,
     1.177,
     0.84,
-    0.887
+    0.887,
+    0.788
    ]
   },
   "BANKNIFTY": {
-   "all": 0.882,
-   "all_prev": 0.911,
-   "vol": 0.838,
-   "near": 0.836,
+   "all": 0.793,
+   "all_prev": 0.882,
+   "vol": 0.899,
+   "near": 0.75,
    "near_exp": "2026-12-29",
-   "near_prev": 0.871,
+   "near_prev": 0.836,
    "series": [
-    0.951,
     0.978,
     0.965,
     0.97,
@@ -967,40 +982,191 @@
     0.937,
     0.981,
     0.911,
-    0.882
+    0.882,
+    0.793
    ]
   },
-  "date": "2026-12-15"
+  "date": "2026-12-16"
  },
  "flows": [
   {
-   "s": "SWIGGY",
+   "s": "SANSERA",
+   "kind": "bulk",
+   "who": "UNNI KOTHENATH RAJAGOPAL",
+   "bs": "SELL",
+   "qty": 1065087,
+   "px": 5400.0,
+   "val": 575.15,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "bulk",
+   "who": "FATHERAJ SINGHVI",
+   "bs": "SELL",
+   "qty": 1065087,
+   "px": 5400.0,
+   "val": 575.15,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "block",
+   "who": "FATHERAJ SINGHVI",
+   "bs": "SELL",
+   "qty": 1065087,
+   "px": 5400.0,
+   "val": 575.15,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "block",
+   "who": "UNNI KOTHENATH RAJAGOPAL",
+   "bs": "SELL",
+   "qty": 1065087,
+   "px": 5400.0,
+   "val": 575.15,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "block",
+   "who": "KOTAK MAHINDRA MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 1009187,
+   "px": 5400.0,
+   "val": 544.96,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "block",
+   "who": "SBI MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 879500,
+   "px": 5400.0,
+   "val": 474.93,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "block",
+   "who": "HDFC MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 740741,
+   "px": 5400.0,
+   "val": 400.0,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "bulk",
+   "who": "KOTAK MAHINDRA MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 740688,
+   "px": 5400.0,
+   "val": 399.97,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "bulk",
+   "who": "HDFC MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 462963,
+   "px": 5400.0,
+   "val": 250.0,
+   "mine": false
+  },
+  {
+   "s": "APLAPOLLO",
+   "kind": "bulk",
+   "who": "BOFA SECURITIES EUROPE SA",
+   "bs": "BUY",
+   "qty": 1492453,
+   "px": 1581.66,
+   "val": 236.06,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "bulk",
+   "who": "SBI MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 385483,
+   "px": 5400.0,
+   "val": 208.16,
+   "mine": false
+  },
+  {
+   "s": "DATAPATTNS",
    "kind": "bulk",
    "who": "GRAVITON RESEARCH CAPITAL LLP",
    "bs": "BUY",
-   "qty": 18021720,
-   "px": 212.21,
-   "val": 382.44,
-   "mine": true
+   "qty": 417443,
+   "px": 4922.99,
+   "val": 205.51,
+   "mine": false
   },
   {
-   "s": "SWIGGY",
+   "s": "DATAPATTNS",
    "kind": "bulk",
    "who": "GRAVITON RESEARCH CAPITAL LLP",
    "bs": "SELL",
-   "qty": 18001117,
-   "px": 212.37,
-   "val": 382.29,
-   "mine": true
+   "qty": 411905,
+   "px": 4928.11,
+   "val": 202.99,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "block",
+   "who": "SBI MUTUAL FUND",
+   "bs": "BUY",
+   "qty": 324346,
+   "px": 5400.0,
+   "val": 175.15,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "block",
+   "who": "D NAMITHA",
+   "bs": "SELL",
+   "qty": 306972,
+   "px": 5400.0,
+   "val": 165.76,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "block",
+   "who": "D NIVEDITHA",
+   "bs": "SELL",
+   "qty": 293960,
+   "px": 5400.0,
+   "val": 158.74,
+   "mine": false
+  },
+  {
+   "s": "SANSERA",
+   "kind": "block",
+   "who": "D DEVARAJ (HUF)",
+   "bs": "SELL",
+   "qty": 242968,
+   "px": 5400.0,
+   "val": 131.2,
+   "mine": false
   },
   {
    "s": "HUBTOWN",
    "kind": "bulk",
    "who": "ARIHANT CAPITAL MARKETS LIMITED",
    "bs": "SELL",
-   "qty": 1945722,
-   "px": 240.77,
-   "val": 46.85,
+   "qty": 4222302,
+   "px": 250.64,
+   "val": 105.83,
    "mine": false
   },
   {
@@ -1008,169 +1174,19 @@
    "kind": "bulk",
    "who": "ARIHANT CAPITAL MARKETS LIMITED",
    "bs": "BUY",
-   "qty": 1903302,
-   "px": 240.32,
-   "val": 45.74,
+   "qty": 4222802,
+   "px": 247.2,
+   "val": 104.39,
    "mine": false
   },
   {
-   "s": "VAIBHAVGBL",
+   "s": "INCRDFIN",
    "kind": "bulk",
-   "who": "MICROCURVES TRADING PRIVATE LIMITED",
-   "bs": "SELL",
-   "qty": 2264767,
-   "px": 166.23,
-   "val": 37.65,
-   "mine": false
-  },
-  {
-   "s": "VAIBHAVGBL",
-   "kind": "bulk",
-   "who": "MICROCURVES TRADING PRIVATE LIMITED",
+   "who": "CLAYPOND CAPITAL PARTNERS PRIVATE LIMI",
    "bs": "BUY",
-   "qty": 2264790,
-   "px": 166.06,
-   "val": 37.61,
-   "mine": false
-  },
-  {
-   "s": "GOLDIAM",
-   "kind": "bulk",
-   "who": "MICROCURVES TRADING PRIVATE LIMITED",
-   "bs": "SELL",
-   "qty": 1192114,
-   "px": 308.11,
-   "val": 36.73,
-   "mine": false
-  },
-  {
-   "s": "GOLDIAM",
-   "kind": "bulk",
-   "who": "MICROCURVES TRADING PRIVATE LIMITED",
-   "bs": "BUY",
-   "qty": 1192114,
-   "px": 308.01,
-   "val": 36.72,
-   "mine": false
-  },
-  {
-   "s": "QUICKHEAL",
-   "kind": "bulk",
-   "who": "HRTI PRIVATE LIMITED",
-   "bs": "SELL",
-   "qty": 1337512,
-   "px": 270.43,
-   "val": 36.17,
-   "mine": false
-  },
-  {
-   "s": "QUICKHEAL",
-   "kind": "bulk",
-   "who": "HRTI PRIVATE LIMITED",
-   "bs": "BUY",
-   "qty": 1276430,
-   "px": 270.7,
-   "val": 34.55,
-   "mine": false
-  },
-  {
-   "s": "AGIIL",
-   "kind": "bulk",
-   "who": "ARIHANT CAPITAL MARKETS LIMITED",
-   "bs": "BUY",
-   "qty": 898901,
-   "px": 375.52,
-   "val": 33.76,
-   "mine": false
-  },
-  {
-   "s": "AGIIL",
-   "kind": "bulk",
-   "who": "ARIHANT CAPITAL MARKETS LIMITED",
-   "bs": "SELL",
-   "qty": 888785,
-   "px": 377.0,
-   "val": 33.51,
-   "mine": false
-  },
-  {
-   "s": "GALAPREC",
-   "kind": "bulk",
-   "who": "MICROCURVES TRADING PRIVATE LIMITED",
-   "bs": "SELL",
-   "qty": 235078,
-   "px": 1371.44,
-   "val": 32.24,
-   "mine": false
-  },
-  {
-   "s": "GALAPREC",
-   "kind": "bulk",
-   "who": "MICROCURVES TRADING PRIVATE LIMITED",
-   "bs": "BUY",
-   "qty": 235078,
-   "px": 1371.22,
-   "val": 32.23,
-   "mine": false
-  },
-  {
-   "s": "BAJAJHCARE",
-   "kind": "bulk",
-   "who": "VIJAY KISHANLAL KEDIA",
-   "bs": "BUY",
-   "qty": 800000,
-   "px": 393.86,
-   "val": 31.51,
-   "mine": false
-  },
-  {
-   "s": "BAJAJHCARE",
-   "kind": "bulk",
-   "who": "SWASTIK CAPITAL",
-   "bs": "SELL",
-   "qty": 782574,
-   "px": 394.1,
-   "val": 30.84,
-   "mine": false
-  },
-  {
-   "s": "ONIXSOLAR",
-   "kind": "bulk",
-   "who": "ABHISHEK ASHVINBHAI KAMDAR",
-   "bs": "BUY",
-   "qty": 967498,
-   "px": 298.45,
-   "val": 28.87,
-   "mine": false
-  },
-  {
-   "s": "HUBTOWN",
-   "kind": "bulk",
-   "who": "TIGER STRATEGIES FUND -I",
-   "bs": "SELL",
-   "qty": 1181818,
-   "px": 240.01,
-   "val": 28.36,
-   "mine": false
-  },
-  {
-   "s": "VAIBHAVGBL",
-   "kind": "bulk",
-   "who": "ALGOCORE TRADING LLP",
-   "bs": "SELL",
-   "qty": 1712272,
-   "px": 165.6,
-   "val": 28.36,
-   "mine": false
-  },
-  {
-   "s": "VAIBHAVGBL",
-   "kind": "bulk",
-   "who": "ALGOCORE TRADING LLP",
-   "bs": "BUY",
-   "qty": 1712272,
-   "px": 165.49,
-   "val": 28.34,
+   "qty": 7600000,
+   "px": 129.8,
+   "val": 98.65,
    "mine": false
   }
  ]
